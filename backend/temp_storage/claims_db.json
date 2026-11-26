@@ -1,0 +1,3657 @@
+{
+  "clm-001": {
+    "id": "clm-001",
+    "claimNumber": "CLM-2026-9842",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "Aarav Sharma (Verified 1795624046557)",
+    "patientAge": 34,
+    "patientGender": "Male",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "aarav.sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS, FRCS",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis - Post Operative Review 1795624046557",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 148500.0,
+    "submissionDate": "2026-03-14T10:30:00Z",
+    "submittedByRole": "customer",
+    "status": "Under Officer Review",
+    "aiProcessingStatus": "Completed",
+    "aiRiskLevel": "Low",
+    "documents": [
+      {
+        "id": "doc-001-1",
+        "claimId": "clm-001",
+        "fileName": "Apollo_Final_Itemized_Hospital_Bill_INV8821.pdf",
+        "fileSize": 1845200,
+        "fileType": "application/pdf",
+        "documentType": "Hospital Bill",
+        "uploadedAt": "2026-03-14T10:31:00Z",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-001/bill_8821.pdf",
+        "fileHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "ocrConfidence": 0.98,
+        "pageCount": 3,
+        "status": "processed",
+        "previewUrl": "/documents/apollo_bill_preview.png",
+        "ocrText": "APOLLO SUPER SPECIALITY HOSPITAL\nFINAL IPD INVOICE & ITEMIZED BILL\nBill No: INV-APO-2026-8821 | Date: 13-Mar-2026\nPatient Name: Aarav Sharma | Age: 34 Y / Male\nAdmission: 10-Mar-2026 | Discharge: 13-Mar-2026\nPrimary Diagnosis: Acute Appendicitis with Localized Peritonitis\nTotal Due: Rs. 1,48,500.00"
+      },
+      {
+        "id": "doc-001-2",
+        "claimId": "clm-001",
+        "fileName": "Discharge_Summary_Aarav_Sharma.pdf",
+        "fileSize": 924500,
+        "fileType": "application/pdf",
+        "documentType": "Discharge Summary",
+        "uploadedAt": "2026-03-14T10:32:00Z",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-001/discharge_summary.pdf",
+        "fileHash": "sha256:4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+        "ocrConfidence": 0.96,
+        "pageCount": 2,
+        "status": "processed",
+        "previewUrl": "/documents/discharge_summary_preview.png",
+        "ocrText": "APOLLO HOSPITALS - DISCHARGE SUMMARY\nPatient: Aarav Sharma, 34M\nAdmission: 10/03/2026 | Discharge: 13/03/2026\nOperative Procedure: Laparoscopic Appendectomy on 10/03/2026\nDischarge Condition: Stable"
+      }
+    ],
+    "extractedData": {
+      "patientName": "Aarav Sharma (Verified 1795624046557)",
+      "patientAge": 34,
+      "patientGender": "Male",
+      "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "Acute Appendicitis - Post Operative Review 1795624046557",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-APO-2026-8821",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-1",
+          "description": "Single Deluxe Room (3 Days)",
+          "category": "room_rent",
+          "quantity": 3,
+          "unitRate": 9500,
+          "amount": 28500,
+          "isCovered": true
+        },
+        {
+          "id": "item-2",
+          "description": "OT Charges & Anesthesia",
+          "category": "surgeon_fee",
+          "quantity": 1,
+          "unitRate": 42000,
+          "amount": 42000,
+          "isCovered": true
+        },
+        {
+          "id": "item-3",
+          "description": "Surgeon Professional Fee",
+          "category": "surgeon_fee",
+          "quantity": 1,
+          "unitRate": 35000,
+          "amount": 35000,
+          "isCovered": true
+        },
+        {
+          "id": "item-4",
+          "description": "Pharmacy & Consumables",
+          "category": "pharmacy",
+          "quantity": 1,
+          "unitRate": 24500,
+          "amount": 24500,
+          "isCovered": true
+        },
+        {
+          "id": "item-5",
+          "description": "Diagnostics & Pathology",
+          "category": "investigation",
+          "quantity": 1,
+          "unitRate": 14000,
+          "amount": 14000,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 148500.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 148500.0,
+      "confidenceScore": 0.98,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Inpatient Hospitalization & Surgical Procedures",
+        "pageNumber": 4,
+        "retrievedText": "Surgical procedures requiring inpatient hospitalization are 100% admissible subject to overall sum insured.",
+        "relevanceScore": 0.94,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-001-1",
+        "title": "Bill Arithmetic Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Itemized sum matches claimed total exactly.",
+        "detail": "Breakdown sum (Rs. 1,48,500) matches claimed amount."
+      },
+      {
+        "id": "chk-001-2",
+        "title": "Clinical Treatment Alignment",
+        "category": "clinical",
+        "status": "passed",
+        "finding": "Laparoscopic appendectomy matches Acute Appendicitis indication.",
+        "detail": "Procedure code K35.80 clinically consistent with diagnosis."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-001",
+      "claimId": "clm-001",
+      "generatedAt": "2026-03-14T10:33:00Z",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 12,
+      "recommendedPayableAmount": 148500.0,
+      "advisorySummary": "Claim is mathematically verified, clinically consistent, and covered under Star Health Comprehensive Plan. Recommended payable: Rs. 1,48,500.00. Ready for final adjudication by authorized insurance officer.",
+      "financialBreakdown": {
+        "totalClaimed": 148500.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 148500.0
+      },
+      "policyApplicabilitySummary": "Covered under Standard Inpatient Care clause.",
+      "clinicalConsistencyRating": "High",
+      "disclaimer": "AI advisory assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-001-1",
+        "claimId": "clm-001",
+        "timestamp": "2026-03-14T10:30:00Z",
+        "actorName": "Aarav Sharma",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Claim submitted with 2 supporting medical documents."
+      },
+      {
+        "id": "log-001-2",
+        "claimId": "clm-001",
+        "timestamp": "2026-03-14T10:33:00Z",
+        "actorName": "ClaimSense AI Engine",
+        "actorRole": "insurance",
+        "action": "AI Verification Complete",
+        "details": "Status: Under Officer Review. Risk Score: 12/100. Payable: Rs. 1,48,500.00."
+      },
+      {
+        "id": "log-1795610942302",
+        "claimId": "clm-001",
+        "timestamp": "2026-11-25T12:49:02.302632",
+        "actorName": "Dr. Ramesh Gupta, Senior Adjudicator",
+        "actorRole": "insurance",
+        "action": "EXTRACTED_DATA_MANUALLY_EDITED",
+        "details": "Adjudicator updated: patientName: 'Aarav Sharma' -> 'Aarav Sharma (Verified)'; diagnosis: 'Acute Appendicitis with Localized Peritonitis' -> 'Acute Appendicitis with Localized Peritonitis - Post Operative'. Notes: Correction verified with chief medical records officer"
+      },
+      {
+        "id": "log-1795611458353",
+        "claimId": "clm-001",
+        "timestamp": "2026-11-25T12:57:38.353782",
+        "actorName": "Insurance Officer",
+        "actorRole": "insurance",
+        "action": "EXTRACTED_DATA_MANUALLY_EDITED",
+        "details": "Adjudicator updated: patientName: 'Aarav Sharma (Verified)' -> 'Aarav Sharma (Verified 2)'. Notes: Manual correction by claims adjudicator"
+      },
+      {
+        "id": "log-1795611792030",
+        "claimId": "clm-001",
+        "timestamp": "2026-11-25T13:03:12.030751",
+        "actorName": "Dr. Ramesh Gupta, Senior Adjudicator",
+        "actorRole": "insurance",
+        "action": "EXTRACTED_DATA_MANUALLY_EDITED",
+        "details": "Adjudicator updated: patientName: 'Aarav Sharma (Verified 2)' -> 'Aarav Sharma (Verified 1795611791980)'; diagnosis: 'Acute Appendicitis with Localized Peritonitis - Post Operative' -> 'Acute Appendicitis - Post Operative Review 1795611791980'. Notes: Correction verified at timestamp 1795611791980"
+      },
+      {
+        "id": "log-1795611854898",
+        "claimId": "clm-001",
+        "timestamp": "2026-11-25T13:04:14.898558",
+        "actorName": "Dr. Ramesh Gupta, Senior Adjudicator",
+        "actorRole": "insurance",
+        "action": "EXTRACTED_DATA_MANUALLY_EDITED",
+        "details": "Adjudicator updated: patientName: 'Aarav Sharma (Verified 1795611791980)' -> 'Aarav Sharma (Verified 1795611854836)'; diagnosis: 'Acute Appendicitis - Post Operative Review 1795611791980' -> 'Acute Appendicitis - Post Operative Review 1795611854836'. Notes: Correction verified at timestamp 1795611854836"
+      },
+      {
+        "id": "log-1795624046613",
+        "claimId": "clm-001",
+        "timestamp": "2026-11-25T16:27:26.613851",
+        "actorName": "Dr. Ramesh Gupta, Senior Adjudicator",
+        "actorRole": "insurance",
+        "action": "EXTRACTED_DATA_MANUALLY_EDITED",
+        "details": "Adjudicator updated: patientName: 'Aarav Sharma (Verified 1795611854836)' -> 'Aarav Sharma (Verified 1795624046557)'; diagnosis: 'Acute Appendicitis - Post Operative Review 1795611854836' -> 'Acute Appendicitis - Post Operative Review 1795624046557'. Notes: Correction verified at timestamp 1795624046557"
+      }
+    ]
+  },
+  "clm-1795449875038": {
+    "id": "clm-1795449875038",
+    "claimNumber": "CLM-2026-1593",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "Aarav Sharma",
+    "patientAge": 34,
+    "patientGender": "Male",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "aarav.sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 148500.0,
+    "submissionDate": "2026-11-23T16:04:35.038096",
+    "submittedByRole": "customer",
+    "status": "Under Officer Review",
+    "aiProcessingStatus": "Completed",
+    "aiRiskLevel": "Low",
+    "documents": [
+      {
+        "id": "doc-clm-1795449875038-1",
+        "claimId": "clm-1795449875038",
+        "fileName": "Apollo_Final_Itemized_Hospital_Bill.pdf",
+        "fileSize": 1603,
+        "fileType": "application/pdf",
+        "documentType": "Hospital Bill",
+        "uploadedAt": "2026-11-23T16:04:35.038096",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-1795449875038/Apollo_Final_Itemized_Hospital_Bill.pdf",
+        "fileHash": "sha256:36444848",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nAPOLLO SUPER SPECIALITY HOSPITAL\nSarita Vihar, Delhi Mathura Road, New Delhi - 110076\nFINAL INPATIENT TAX INVOICE & ITEMIZED BILL\nPatient Name: Aarav Sharma                  UHID / IPD: APO-IPD-98124\nAge / Gender: 34 Y / Male                  Bill Date: 13/03/2026\nTreating Doctor: Dr. Vivek Sengupta         Invoice Number: INV-APO-2026-9812\nAdmission Date: 10/03/2026                 Discharge Date: 13/03/2026\nDiagnosis: Acute Appendicitis with Localized Peritonitis\nInsurance TPA Desk: Star Health Insurance   Policy No: STAR-COMP-2024-88912\nITEMIZED BILLING BREAKUP:\n1. Room Rent & Nursing Charges (3 Days @ Rs. 10000/day):  Rs. 30,000.00\n2. ICU / High Dependency Care Charges:                   Rs. 25,000.00\n3. Operation Theatre & Surgeon Consultation Charges:     Rs. 50,000.00\n4. Investigation & Clinical Pathology Charges:           Rs. 20,000.00\n5. Inpatient Pharmacy & Surgical Consumables:            Rs. 23,500.00\nTOTAL BILL AMOUNT: Rs. 148,500.00\nNET PAYABLE: Rs. 148,500.00\nAmount in Words: One Lakh Forty Eight Thousand Five Hundred Only."
+      }
+    ],
+    "extractedData": {
+      "patientName": "Aarav Sharma",
+      "patientAge": 34,
+      "patientGender": "Male",
+      "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-1593",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795449875038-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 148500.0,
+          "amount": 148500.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 148500.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 148500.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795449875038-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-1593 created with 1 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795449875038",
+      "claimId": "clm-1795449875038",
+      "generatedAt": "2026-11-23 16:04:48 UTC",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 25,
+      "recommendedPayableAmount": 148500.0,
+      "advisorySummary": "Claim is mathematically verified, cross-document consistent, and substantiated by policy terms. Recommended payable: \u20b9148,500.00 with \u20b90.00 policy deductions. Awaiting final settlement decision by authorized human reviewer.",
+      "financialBreakdown": {
+        "totalClaimed": 148500.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 148500.0
+      },
+      "policyApplicabilitySummary": "Analyzed against 3 policy clauses",
+      "clinicalConsistencyRating": "Low",
+      "disclaimer": "Automated AI assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795449877077",
+        "claimId": "clm-1795449875038",
+        "timestamp": "2026-11-23T16:04:35.038096",
+        "actorName": "Aarav Sharma",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 148,500.00 with 1 documents."
+      },
+      {
+        "id": "log-1795449879949",
+        "claimId": "clm-1795449875038",
+        "timestamp": "2026-11-23T16:04:39.949422",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795449888395",
+        "claimId": "clm-1795449875038",
+        "timestamp": "2026-11-23T16:04:48.395461",
+        "actorName": "ClaimSense AI Engine",
+        "actorRole": "insurance",
+        "action": "BACKGROUND_PROCESSING_COMPLETE",
+        "details": "AI pipeline complete. Status: Under Officer Review. Risk Score: 25/100. Payable: Rs. 148,500.00"
+      }
+    ]
+  },
+  "clm-1795450074458": {
+    "id": "clm-1795450074458",
+    "claimNumber": "CLM-2026-7466",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "Aarav Sharma",
+    "patientAge": 34,
+    "patientGender": "Male",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "aarav.sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 148500.0,
+    "submissionDate": "2026-11-23T16:07:54.458124",
+    "submittedByRole": "customer",
+    "status": "Approved",
+    "aiProcessingStatus": "Completed",
+    "aiRiskLevel": "Low",
+    "documents": [
+      {
+        "id": "doc-clm-1795450074458-1",
+        "claimId": "clm-1795450074458",
+        "fileName": "Apollo_Final_Itemized_Hospital_Bill.pdf",
+        "fileSize": 1603,
+        "fileType": "application/pdf",
+        "documentType": "Hospital Bill",
+        "uploadedAt": "2026-11-23T16:07:54.458124",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-1795450074458/Apollo_Final_Itemized_Hospital_Bill.pdf",
+        "fileHash": "sha256:54497491",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nAPOLLO SUPER SPECIALITY HOSPITAL\nSarita Vihar, Delhi Mathura Road, New Delhi - 110076\nFINAL INPATIENT TAX INVOICE & ITEMIZED BILL\nPatient Name: Aarav Sharma                  UHID / IPD: APO-IPD-98124\nAge / Gender: 34 Y / Male                  Bill Date: 13/03/2026\nTreating Doctor: Dr. Vivek Sengupta         Invoice Number: INV-APO-2026-9812\nAdmission Date: 10/03/2026                 Discharge Date: 13/03/2026\nDiagnosis: Acute Appendicitis with Localized Peritonitis\nInsurance TPA Desk: Star Health Insurance   Policy No: STAR-COMP-2024-88912\nITEMIZED BILLING BREAKUP:\n1. Room Rent & Nursing Charges (3 Days @ Rs. 10000/day):  Rs. 30,000.00\n2. ICU / High Dependency Care Charges:                   Rs. 25,000.00\n3. Operation Theatre & Surgeon Consultation Charges:     Rs. 50,000.00\n4. Investigation & Clinical Pathology Charges:           Rs. 20,000.00\n5. Inpatient Pharmacy & Surgical Consumables:            Rs. 23,500.00\nTOTAL BILL AMOUNT: Rs. 148,500.00\nNET PAYABLE: Rs. 148,500.00\nAmount in Words: One Lakh Forty Eight Thousand Five Hundred Only."
+      }
+    ],
+    "extractedData": {
+      "patientName": "Aarav Sharma",
+      "patientAge": 34,
+      "patientGender": "Male",
+      "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-7466",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795450074458-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 148500.0,
+          "amount": 148500.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 148500.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 148500.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795450074458-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-7466 created with 1 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795450074458",
+      "claimId": "clm-1795450074458",
+      "generatedAt": "2026-11-23 16:08:00 UTC",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 25,
+      "recommendedPayableAmount": 148500.0,
+      "advisorySummary": "Claim is mathematically verified, cross-document consistent, and substantiated by policy terms. Recommended payable: \u20b9148,500.00 with \u20b90.00 policy deductions. Awaiting final settlement decision by authorized human reviewer.",
+      "financialBreakdown": {
+        "totalClaimed": 148500.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 148500.0
+      },
+      "policyApplicabilitySummary": "Analyzed against 3 policy clauses",
+      "clinicalConsistencyRating": "Low",
+      "disclaimer": "Automated AI assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795450074459",
+        "claimId": "clm-1795450074458",
+        "timestamp": "2026-11-23T16:07:54.458124",
+        "actorName": "Aarav Sharma",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 148,500.00 with 1 documents."
+      },
+      {
+        "id": "log-1795450074472",
+        "claimId": "clm-1795450074458",
+        "timestamp": "2026-11-23T16:07:54.472421",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795450080511",
+        "claimId": "clm-1795450074458",
+        "timestamp": "2026-11-23T16:08:00.512012",
+        "actorName": "ClaimSense AI Engine",
+        "actorRole": "insurance",
+        "action": "BACKGROUND_PROCESSING_COMPLETE",
+        "details": "AI pipeline complete. Status: Under Officer Review. Risk Score: 25/100. Payable: Rs. 148,500.00"
+      },
+      {
+        "id": "log-1795450087430",
+        "claimId": "clm-1795450074458",
+        "timestamp": "2026-11-23T16:08:07.430114",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_APPROVED",
+        "details": "Status updated to 'Approved'. Notes: Decision: APPROVED. Approved: Rs. 148,500.00. Reason: Itemized hospital bill verified and consistent with surgical appendectomy coverage."
+      }
+    ]
+  },
+  "clm-1795450088220": {
+    "id": "clm-1795450088220",
+    "claimNumber": "CLM-2026-3800",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "Aarav Sharma",
+    "patientAge": 34,
+    "patientGender": "Male",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "aarav.sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 148500.0,
+    "submissionDate": "2026-11-23T16:08:08.220807",
+    "submittedByRole": "customer",
+    "status": "Under Officer Review",
+    "aiProcessingStatus": "Completed",
+    "aiRiskLevel": "Low",
+    "documents": [
+      {
+        "id": "doc-clm-1795450088220-1",
+        "claimId": "clm-1795450088220",
+        "fileName": "bill1.pdf",
+        "fileSize": 1603,
+        "fileType": "application/pdf",
+        "documentType": "Hospital Bill",
+        "uploadedAt": "2026-11-23T16:08:08.220807",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-1795450088220/bill1.pdf",
+        "fileHash": "sha256:32102945",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nAPOLLO SUPER SPECIALITY HOSPITAL\nSarita Vihar, Delhi Mathura Road, New Delhi - 110076\nFINAL INPATIENT TAX INVOICE & ITEMIZED BILL\nPatient Name: Aarav Sharma                  UHID / IPD: APO-IPD-98124\nAge / Gender: 34 Y / Male                  Bill Date: 13/03/2026\nTreating Doctor: Dr. Vivek Sengupta         Invoice Number: INV-APO-2026-9812\nAdmission Date: 10/03/2026                 Discharge Date: 13/03/2026\nDiagnosis: Acute Appendicitis with Localized Peritonitis\nInsurance TPA Desk: Star Health Insurance   Policy No: STAR-COMP-2024-88912\nITEMIZED BILLING BREAKUP:\n1. Room Rent & Nursing Charges (3 Days @ Rs. 10000/day):  Rs. 30,000.00\n2. ICU / High Dependency Care Charges:                   Rs. 25,000.00\n3. Operation Theatre & Surgeon Consultation Charges:     Rs. 50,000.00\n4. Investigation & Clinical Pathology Charges:           Rs. 20,000.00\n5. Inpatient Pharmacy & Surgical Consumables:            Rs. 23,500.00\nTOTAL BILL AMOUNT: Rs. 148,500.00\nNET PAYABLE: Rs. 148,500.00\nAmount in Words: One Lakh Forty Eight Thousand Five Hundred Only."
+      }
+    ],
+    "extractedData": {
+      "patientName": "Aarav Sharma",
+      "patientAge": 34,
+      "patientGender": "Male",
+      "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-3800",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795450088220-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 148500.0,
+          "amount": 148500.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 148500.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 148500.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795450088220-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-3800 created with 1 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795450088220",
+      "claimId": "clm-1795450088220",
+      "generatedAt": "2026-11-23 16:08:13 UTC",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 25,
+      "recommendedPayableAmount": 148500.0,
+      "advisorySummary": "Claim is mathematically verified, cross-document consistent, and substantiated by policy terms. Recommended payable: \u20b9148,500.00 with \u20b90.00 policy deductions. Awaiting final settlement decision by authorized human reviewer.",
+      "financialBreakdown": {
+        "totalClaimed": 148500.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 148500.0
+      },
+      "policyApplicabilitySummary": "Analyzed against 3 policy clauses",
+      "clinicalConsistencyRating": "Low",
+      "disclaimer": "Automated AI assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795450088224",
+        "claimId": "clm-1795450088220",
+        "timestamp": "2026-11-23T16:08:08.220807",
+        "actorName": "Aarav Sharma",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 148,500.00 with 1 documents."
+      },
+      {
+        "id": "log-1795450088232",
+        "claimId": "clm-1795450088220",
+        "timestamp": "2026-11-23T16:08:08.232259",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795450093283",
+        "claimId": "clm-1795450088220",
+        "timestamp": "2026-11-23T16:08:13.283205",
+        "actorName": "ClaimSense AI Engine",
+        "actorRole": "insurance",
+        "action": "BACKGROUND_PROCESSING_COMPLETE",
+        "details": "AI pipeline complete. Status: Under Officer Review. Risk Score: 25/100. Payable: Rs. 148,500.00"
+      }
+    ]
+  },
+  "clm-1795450088239": {
+    "id": "clm-1795450088239",
+    "claimNumber": "CLM-2026-3225",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "Aarav Sharma",
+    "patientAge": 34,
+    "patientGender": "Male",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "aarav.sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 148500.0,
+    "submissionDate": "2026-11-23T16:08:08.239469",
+    "submittedByRole": "customer",
+    "status": "Under Officer Review",
+    "aiProcessingStatus": "Completed",
+    "aiRiskLevel": "Low",
+    "documents": [
+      {
+        "id": "doc-clm-1795450088239-1",
+        "claimId": "clm-1795450088239",
+        "fileName": "bill2.pdf",
+        "fileSize": 1603,
+        "fileType": "application/pdf",
+        "documentType": "Hospital Bill",
+        "uploadedAt": "2026-11-23T16:08:08.239469",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-1795450088239/bill2.pdf",
+        "fileHash": "sha256:15798452",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nAPOLLO SUPER SPECIALITY HOSPITAL\nSarita Vihar, Delhi Mathura Road, New Delhi - 110076\nFINAL INPATIENT TAX INVOICE & ITEMIZED BILL\nPatient Name: Aarav Sharma                  UHID / IPD: APO-IPD-98124\nAge / Gender: 34 Y / Male                  Bill Date: 13/03/2026\nTreating Doctor: Dr. Vivek Sengupta         Invoice Number: INV-APO-2026-9812\nAdmission Date: 10/03/2026                 Discharge Date: 13/03/2026\nDiagnosis: Acute Appendicitis with Localized Peritonitis\nInsurance TPA Desk: Star Health Insurance   Policy No: STAR-COMP-2024-88912\nITEMIZED BILLING BREAKUP:\n1. Room Rent & Nursing Charges (3 Days @ Rs. 10000/day):  Rs. 30,000.00\n2. ICU / High Dependency Care Charges:                   Rs. 25,000.00\n3. Operation Theatre & Surgeon Consultation Charges:     Rs. 50,000.00\n4. Investigation & Clinical Pathology Charges:           Rs. 20,000.00\n5. Inpatient Pharmacy & Surgical Consumables:            Rs. 23,500.00\nTOTAL BILL AMOUNT: Rs. 148,500.00\nNET PAYABLE: Rs. 148,500.00\nAmount in Words: One Lakh Forty Eight Thousand Five Hundred Only."
+      }
+    ],
+    "extractedData": {
+      "patientName": "Aarav Sharma",
+      "patientAge": 34,
+      "patientGender": "Male",
+      "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-3225",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795450088239-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 148500.0,
+          "amount": 148500.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 148500.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 148500.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795450088239-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-3225 created with 1 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795450088239",
+      "claimId": "clm-1795450088239",
+      "generatedAt": "2026-11-23 16:08:13 UTC",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 25,
+      "recommendedPayableAmount": 148500.0,
+      "advisorySummary": "Claim is mathematically verified, cross-document consistent, and substantiated by policy terms. Recommended payable: \u20b9148,500.00 with \u20b90.00 policy deductions. Awaiting final settlement decision by authorized human reviewer.",
+      "financialBreakdown": {
+        "totalClaimed": 148500.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 148500.0
+      },
+      "policyApplicabilitySummary": "Analyzed against 3 policy clauses",
+      "clinicalConsistencyRating": "Low",
+      "disclaimer": "Automated AI assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795450088241",
+        "claimId": "clm-1795450088239",
+        "timestamp": "2026-11-23T16:08:08.239469",
+        "actorName": "Aarav Sharma",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 148,500.00 with 1 documents."
+      },
+      {
+        "id": "log-1795450088257",
+        "claimId": "clm-1795450088239",
+        "timestamp": "2026-11-23T16:08:08.257181",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795450093281",
+        "claimId": "clm-1795450088239",
+        "timestamp": "2026-11-23T16:08:13.281531",
+        "actorName": "ClaimSense AI Engine",
+        "actorRole": "insurance",
+        "action": "BACKGROUND_PROCESSING_COMPLETE",
+        "details": "AI pipeline complete. Status: Under Officer Review. Risk Score: 25/100. Payable: Rs. 148,500.00"
+      }
+    ]
+  },
+  "clm-1795451748173": {
+    "id": "clm-1795451748173",
+    "claimNumber": "CLM-2026-4166",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "Harshitha Chittiboina",
+    "patientAge": 20,
+    "patientGender": "Female",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "aarav.sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "hand pain",
+    "icdCode": "K35.80",
+    "treatmentType": "Day Care",
+    "claimedAmount": 8870.0,
+    "submissionDate": "2026-11-23T16:35:48.173330",
+    "submittedByRole": "customer",
+    "status": "Additional Documents Required",
+    "aiProcessingStatus": "Completed",
+    "aiRiskLevel": "High",
+    "documents": [
+      {
+        "id": "doc-clm-1795451748173-1",
+        "claimId": "clm-1795451748173",
+        "fileName": "HarshithaChittiboina_InternshalaResume.pdf",
+        "fileSize": 41377,
+        "fileType": "application/pdf",
+        "documentType": "Unrelated or Unrecognized Documents",
+        "uploadedAt": "2026-11-23T16:35:48.173330",
+        "uploadedBy": "Harshitha Chittiboina",
+        "storagePath": "claims/clm-1795451748173/HarshithaChittiboina_InternshalaResume.pdf",
+        "fileHash": "sha256:17108974",
+        "ocrConfidence": 0.95,
+        "pageCount": 2,
+        "status": "rejected",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nHarshitha Chittiboina\nharshithachittiboina29@gmail.com |  +91 9100950518 | Sriperumbudur\nCAREER OBJECTIVE\nDetail-oriented Computer Science student with a strong foundation in Python and Java, seeking to leverage my skills in programming,\ndata analysis, and problem-solving to contribute to innovative software development projects.\nWORK EXPERIENCE\nSoftware Development \u2022 Internship\nMay 2026 - Present\nMabel Groups, Chennai\nDeveloped and implemented data preprocessing pipelines, enhancing data quality for analysis, resulting in improved accuracy of\ninsights. Applied machine learning algorithms to address specific business challenges, leading to a measurable increase in operational\nefficiency. Conducted comprehensive data analysis using Python, creating visualizations that identified key trends and insights, which\ninformed strategic decision-making. Collaborated with mentors and team members to deliver data-driven solutions and reports,\ncontributing to a 20% increase in project delivery speed.\nEDUCATION\nB.Tech, Computer Science & Engineering\n2024 - 2028\nSaveetha School Of Engineering\nSenior Secondary (XII), Sse\nScience\n2024\nViswasai Junior College\nPercentage: 96.00%\nSecondary (X), Sse\n2023\nSecondary School\nPercentage: 93.00%\nTRAININGS / CERTIFICATIONS\nIndustry Institution Summit 7.0 - Participation Certificate\nApr 2026 - May 2026\nSaveetha University, Chennai\nPORTFOLIO\nGitHub link \u2197\nLeetcode link \u2197\nPROJECTS\nPropCare \u2013 Predictive Property Intelligence\nPlatform \u2197 \nOct 2026\nIoT-Based Water Quality Monitoring System \u2013\n(JEPPIAAR Hackathon)\nSep 2026\nClaimSense AI \u2013 AI-Powered Insurance Claim\nAnalysis System\nNov 2026 - Present\nClaimSense AI \u2013 AI-Powered Healthcare Insurance\nClaim Verification & Assistance \u2197 \nNov 2026 - Present\nDeveloped ClaimSense AI, an AI-based healthcare insurance\nclaim verification platform. Analyzed medical documents and\npolicy terms to detect missing records and inconsistencies.\nGenerated AI-driven claim assessment reports using document\nextraction and RAG.\nPage - 1/2\n\n--- [Page 2] ---\nSKILLS\n\u2022\u00a0 Java\n\u2022\u00a0 CSS\n\u2022\u00a0 HTML\n\u2022\u00a0 JavaScript\n\u2022\u00a0 Python\n\u2022\u00a0 C#\n\u2022\u00a0 Kotlin\n\u2022\u00a0 MySQL\n\u2022\u00a0 SQL\n\u2022\u00a0 MongoDB\n\u2022\u00a0 Data Structures\n\u2022\u00a0 Operating Systems\n\u2022\u00a0 Arduino\n\u2022\u00a0 Git\n\u2022\u00a0 Power BI\n\u2022\u00a0 VS Code\n\u2022\u00a0 IntelliJ IDEA\n\u2022\u00a0 React\nADDITIONAL DETAILS\n- Received **Best Project Presentation Award** for outstanding project presentation. - Participated in **IET Tech Start Summit**,\ngaining exposure to innovation, technology, and entrepreneurship.\nAnalytical Thinking\nProblem Solving\nTeam Collaboration\nWeb Development\nContent Creation\nPage - 2/2"
+      }
+    ],
+    "extractedData": {
+      "patientName": "Harshitha Chittiboina",
+      "patientAge": 20,
+      "patientGender": "Female",
+      "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "hand pain",
+      "icdCode": "K35.80",
+      "treatment": "Day Care",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-4166",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795451748173-1",
+          "description": "Inpatient Room & Medical Care (hand pain)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 8870.0,
+          "amount": 8870.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 8870.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 8870.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795451748173-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-4166 created with 1 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795451748173",
+      "claimId": "clm-1795451748173",
+      "generatedAt": "2026-11-23 16:36:51 UTC",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 100,
+      "recommendedPayableAmount": 0.0,
+      "advisorySummary": "CRITICAL REJECTION: Non-medical or unrelated document(s) detected: HarshithaChittiboina_InternshalaResume.pdf (Unrelated or Unrecognized Documents). Reason: Document is identified as an invalid/unrelated non-medical document (Utility Bill / Personal Record: matched indicator 'RESUME'). Insurance claims strictly require legitimate healthcare treatment documentation.. The application has rejected this document. Recommended payable amount: \u20b90.00.",
+      "financialBreakdown": {
+        "totalClaimed": 8870.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 0.0
+      },
+      "policyApplicabilitySummary": "Analyzed against 2 policy clauses",
+      "clinicalConsistencyRating": "High",
+      "disclaimer": "Automated AI assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795451748176",
+        "claimId": "clm-1795451748173",
+        "timestamp": "2026-11-23T16:35:48.173330",
+        "actorName": "Harshitha Chittiboina",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 8,870.00 with 1 documents."
+      },
+      {
+        "id": "log-1795451748187",
+        "claimId": "clm-1795451748173",
+        "timestamp": "2026-11-23T16:35:48.187153",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795451811909",
+        "claimId": "clm-1795451748173",
+        "timestamp": "2026-11-23T16:36:51.909153",
+        "actorName": "ClaimSense AI Engine",
+        "actorRole": "insurance",
+        "action": "BACKGROUND_PROCESSING_COMPLETE",
+        "details": "AI pipeline complete. Status: Additional Documents Required. Risk Score: 100/100. Payable: Rs. 0.00"
+      }
+    ]
+  },
+  "clm-1795454312689": {
+    "id": "clm-1795454312689",
+    "claimNumber": "CLM-2026-3382",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "Aarav Sharma",
+    "patientAge": 34,
+    "patientGender": "Male",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "aarav.sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 148500.0,
+    "submissionDate": "2026-11-23T17:18:32.689660",
+    "submittedByRole": "customer",
+    "status": "Under Officer Review",
+    "aiProcessingStatus": "Completed",
+    "aiRiskLevel": "Low",
+    "documents": [
+      {
+        "id": "doc-clm-1795454312689-1",
+        "claimId": "clm-1795454312689",
+        "fileName": "Apollo_Final_Itemized_Hospital_Bill.pdf",
+        "fileSize": 1603,
+        "fileType": "application/pdf",
+        "documentType": "Hospital Bill",
+        "uploadedAt": "2026-11-23T17:18:32.689660",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-1795454312689/Apollo_Final_Itemized_Hospital_Bill.pdf",
+        "fileHash": "sha256:24225719",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nAPOLLO SUPER SPECIALITY HOSPITAL\nSarita Vihar, Delhi Mathura Road, New Delhi - 110076\nFINAL INPATIENT TAX INVOICE & ITEMIZED BILL\nPatient Name: Aarav Sharma                  UHID / IPD: APO-IPD-98124\nAge / Gender: 34 Y / Male                  Bill Date: 13/03/2026\nTreating Doctor: Dr. Vivek Sengupta         Invoice Number: INV-APO-2026-9812\nAdmission Date: 10/03/2026                 Discharge Date: 13/03/2026\nDiagnosis: Acute Appendicitis with Localized Peritonitis\nInsurance TPA Desk: Star Health Insurance   Policy No: STAR-COMP-2024-88912\nITEMIZED BILLING BREAKUP:\n1. Room Rent & Nursing Charges (3 Days @ Rs. 10000/day):  Rs. 30,000.00\n2. ICU / High Dependency Care Charges:                   Rs. 25,000.00\n3. Operation Theatre & Surgeon Consultation Charges:     Rs. 50,000.00\n4. Investigation & Clinical Pathology Charges:           Rs. 20,000.00\n5. Inpatient Pharmacy & Surgical Consumables:            Rs. 23,500.00\nTOTAL BILL AMOUNT: Rs. 148,500.00\nNET PAYABLE: Rs. 148,500.00\nAmount in Words: One Lakh Forty Eight Thousand Five Hundred Only."
+      }
+    ],
+    "extractedData": {
+      "patientName": "Aarav Sharma",
+      "patientAge": 34,
+      "patientGender": "Male",
+      "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-3382",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795454312689-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 148500.0,
+          "amount": 148500.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 148500.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 148500.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795454312689-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-3382 created with 1 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795454312689",
+      "claimId": "clm-1795454312689",
+      "generatedAt": "2026-11-23 17:19:09 UTC",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 25,
+      "recommendedPayableAmount": 148500.0,
+      "advisorySummary": "Claim is mathematically verified, cross-document consistent, and substantiated by policy terms. Recommended payable: \u20b9148,500.00 with \u20b90.00 policy deductions. Awaiting final settlement decision by authorized human reviewer.",
+      "financialBreakdown": {
+        "totalClaimed": 148500.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 148500.0
+      },
+      "policyApplicabilitySummary": "Analyzed against 3 policy clauses",
+      "clinicalConsistencyRating": "Low",
+      "disclaimer": "Automated AI assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795454312693",
+        "claimId": "clm-1795454312689",
+        "timestamp": "2026-11-23T17:18:32.689660",
+        "actorName": "Aarav Sharma",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 148,500.00 with 1 documents."
+      },
+      {
+        "id": "log-1795454312705",
+        "claimId": "clm-1795454312689",
+        "timestamp": "2026-11-23T17:18:32.705233",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795454327311",
+        "claimId": "clm-1795454312689",
+        "timestamp": "2026-11-23T17:18:47.311120",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_APPROVED",
+        "details": "Status updated to 'Approved'. Notes: Decision: APPROVED. Approved: Rs. 148,500.00. Reason: Itemized hospital bill verified and consistent with surgical appendectomy coverage."
+      },
+      {
+        "id": "log-1795454349775",
+        "claimId": "clm-1795454312689",
+        "timestamp": "2026-11-23T17:19:09.775442",
+        "actorName": "ClaimSense AI Engine",
+        "actorRole": "insurance",
+        "action": "BACKGROUND_PROCESSING_COMPLETE",
+        "details": "AI pipeline complete. Status: Under Officer Review. Risk Score: 25/100. Payable: Rs. 148,500.00"
+      }
+    ]
+  },
+  "clm-1795454350610": {
+    "id": "clm-1795454350610",
+    "claimNumber": "CLM-2026-7376",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "Aarav Sharma",
+    "patientAge": 34,
+    "patientGender": "Male",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "aarav.sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 148500.0,
+    "submissionDate": "2026-11-23T17:19:10.610070",
+    "submittedByRole": "customer",
+    "status": "Under Officer Review",
+    "aiProcessingStatus": "Completed",
+    "aiRiskLevel": "Low",
+    "documents": [
+      {
+        "id": "doc-clm-1795454350610-1",
+        "claimId": "clm-1795454350610",
+        "fileName": "bill1.pdf",
+        "fileSize": 1603,
+        "fileType": "application/pdf",
+        "documentType": "Hospital Bill",
+        "uploadedAt": "2026-11-23T17:19:10.610070",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-1795454350610/bill1.pdf",
+        "fileHash": "sha256:90392055",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nAPOLLO SUPER SPECIALITY HOSPITAL\nSarita Vihar, Delhi Mathura Road, New Delhi - 110076\nFINAL INPATIENT TAX INVOICE & ITEMIZED BILL\nPatient Name: Aarav Sharma                  UHID / IPD: APO-IPD-98124\nAge / Gender: 34 Y / Male                  Bill Date: 13/03/2026\nTreating Doctor: Dr. Vivek Sengupta         Invoice Number: INV-APO-2026-9812\nAdmission Date: 10/03/2026                 Discharge Date: 13/03/2026\nDiagnosis: Acute Appendicitis with Localized Peritonitis\nInsurance TPA Desk: Star Health Insurance   Policy No: STAR-COMP-2024-88912\nITEMIZED BILLING BREAKUP:\n1. Room Rent & Nursing Charges (3 Days @ Rs. 10000/day):  Rs. 30,000.00\n2. ICU / High Dependency Care Charges:                   Rs. 25,000.00\n3. Operation Theatre & Surgeon Consultation Charges:     Rs. 50,000.00\n4. Investigation & Clinical Pathology Charges:           Rs. 20,000.00\n5. Inpatient Pharmacy & Surgical Consumables:            Rs. 23,500.00\nTOTAL BILL AMOUNT: Rs. 148,500.00\nNET PAYABLE: Rs. 148,500.00\nAmount in Words: One Lakh Forty Eight Thousand Five Hundred Only."
+      }
+    ],
+    "extractedData": {
+      "patientName": "Aarav Sharma",
+      "patientAge": 34,
+      "patientGender": "Male",
+      "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-7376",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795454350610-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 148500.0,
+          "amount": 148500.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 148500.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 148500.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795454350610-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-7376 created with 1 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795454350610",
+      "claimId": "clm-1795454350610",
+      "generatedAt": "2026-11-23 17:19:15 UTC",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 25,
+      "recommendedPayableAmount": 148500.0,
+      "advisorySummary": "Claim is mathematically verified, cross-document consistent, and substantiated by policy terms. Recommended payable: \u20b9148,500.00 with \u20b90.00 policy deductions. Awaiting final settlement decision by authorized human reviewer.",
+      "financialBreakdown": {
+        "totalClaimed": 148500.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 148500.0
+      },
+      "policyApplicabilitySummary": "Analyzed against 3 policy clauses",
+      "clinicalConsistencyRating": "Low",
+      "disclaimer": "Automated AI assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795454350613",
+        "claimId": "clm-1795454350610",
+        "timestamp": "2026-11-23T17:19:10.610070",
+        "actorName": "Aarav Sharma",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 148,500.00 with 1 documents."
+      },
+      {
+        "id": "log-1795454350626",
+        "claimId": "clm-1795454350610",
+        "timestamp": "2026-11-23T17:19:10.625991",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795454355409",
+        "claimId": "clm-1795454350610",
+        "timestamp": "2026-11-23T17:19:15.409955",
+        "actorName": "ClaimSense AI Engine",
+        "actorRole": "insurance",
+        "action": "BACKGROUND_PROCESSING_COMPLETE",
+        "details": "AI pipeline complete. Status: Under Officer Review. Risk Score: 25/100. Payable: Rs. 148,500.00"
+      }
+    ]
+  },
+  "clm-1795454350634": {
+    "id": "clm-1795454350634",
+    "claimNumber": "CLM-2026-2101",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "Aarav Sharma",
+    "patientAge": 34,
+    "patientGender": "Male",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "aarav.sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 148500.0,
+    "submissionDate": "2026-11-23T17:19:10.634816",
+    "submittedByRole": "customer",
+    "status": "Under Officer Review",
+    "aiProcessingStatus": "Completed",
+    "aiRiskLevel": "Low",
+    "documents": [
+      {
+        "id": "doc-clm-1795454350634-1",
+        "claimId": "clm-1795454350634",
+        "fileName": "bill2.pdf",
+        "fileSize": 1603,
+        "fileType": "application/pdf",
+        "documentType": "Hospital Bill",
+        "uploadedAt": "2026-11-23T17:19:10.634816",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-1795454350634/bill2.pdf",
+        "fileHash": "sha256:32166520",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nAPOLLO SUPER SPECIALITY HOSPITAL\nSarita Vihar, Delhi Mathura Road, New Delhi - 110076\nFINAL INPATIENT TAX INVOICE & ITEMIZED BILL\nPatient Name: Aarav Sharma                  UHID / IPD: APO-IPD-98124\nAge / Gender: 34 Y / Male                  Bill Date: 13/03/2026\nTreating Doctor: Dr. Vivek Sengupta         Invoice Number: INV-APO-2026-9812\nAdmission Date: 10/03/2026                 Discharge Date: 13/03/2026\nDiagnosis: Acute Appendicitis with Localized Peritonitis\nInsurance TPA Desk: Star Health Insurance   Policy No: STAR-COMP-2024-88912\nITEMIZED BILLING BREAKUP:\n1. Room Rent & Nursing Charges (3 Days @ Rs. 10000/day):  Rs. 30,000.00\n2. ICU / High Dependency Care Charges:                   Rs. 25,000.00\n3. Operation Theatre & Surgeon Consultation Charges:     Rs. 50,000.00\n4. Investigation & Clinical Pathology Charges:           Rs. 20,000.00\n5. Inpatient Pharmacy & Surgical Consumables:            Rs. 23,500.00\nTOTAL BILL AMOUNT: Rs. 148,500.00\nNET PAYABLE: Rs. 148,500.00\nAmount in Words: One Lakh Forty Eight Thousand Five Hundred Only."
+      }
+    ],
+    "extractedData": {
+      "patientName": "Aarav Sharma",
+      "patientAge": 34,
+      "patientGender": "Male",
+      "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-2101",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795454350634-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 148500.0,
+          "amount": 148500.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 148500.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 148500.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795454350634-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-2101 created with 1 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795454350634",
+      "claimId": "clm-1795454350634",
+      "generatedAt": "2026-11-23 17:19:15 UTC",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 25,
+      "recommendedPayableAmount": 148500.0,
+      "advisorySummary": "Claim is mathematically verified, cross-document consistent, and substantiated by policy terms. Recommended payable: \u20b9148,500.00 with \u20b90.00 policy deductions. Awaiting final settlement decision by authorized human reviewer.",
+      "financialBreakdown": {
+        "totalClaimed": 148500.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 148500.0
+      },
+      "policyApplicabilitySummary": "Analyzed against 3 policy clauses",
+      "clinicalConsistencyRating": "Low",
+      "disclaimer": "Automated AI assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795454350639",
+        "claimId": "clm-1795454350634",
+        "timestamp": "2026-11-23T17:19:10.634816",
+        "actorName": "Aarav Sharma",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 148,500.00 with 1 documents."
+      },
+      {
+        "id": "log-1795454350648",
+        "claimId": "clm-1795454350634",
+        "timestamp": "2026-11-23T17:19:10.648400",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795454355412",
+        "claimId": "clm-1795454350634",
+        "timestamp": "2026-11-23T17:19:15.412051",
+        "actorName": "ClaimSense AI Engine",
+        "actorRole": "insurance",
+        "action": "BACKGROUND_PROCESSING_COMPLETE",
+        "details": "AI pipeline complete. Status: Under Officer Review. Risk Score: 25/100. Payable: Rs. 148,500.00"
+      }
+    ]
+  },
+  "clm-1795456333492": {
+    "id": "clm-1795456333492",
+    "claimNumber": "CLM-2026-2204",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "Aarav Sharma",
+    "patientAge": 34,
+    "patientGender": "Male",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "aarav.sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 148500.0,
+    "submissionDate": "2026-11-23T17:52:13.492461",
+    "submittedByRole": "customer",
+    "status": "Under Officer Review",
+    "aiProcessingStatus": "Completed",
+    "aiRiskLevel": "Low",
+    "documents": [
+      {
+        "id": "doc-clm-1795456333492-1",
+        "claimId": "clm-1795456333492",
+        "fileName": "Apollo_Final_Itemized_Hospital_Bill.pdf",
+        "fileSize": 1603,
+        "fileType": "application/pdf",
+        "documentType": "Hospital Bill",
+        "uploadedAt": "2026-11-23T17:52:13.492461",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-1795456333492/Apollo_Final_Itemized_Hospital_Bill.pdf",
+        "fileHash": "sha256:70543473",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nAPOLLO SUPER SPECIALITY HOSPITAL\nSarita Vihar, Delhi Mathura Road, New Delhi - 110076\nFINAL INPATIENT TAX INVOICE & ITEMIZED BILL\nPatient Name: Aarav Sharma                  UHID / IPD: APO-IPD-98124\nAge / Gender: 34 Y / Male                  Bill Date: 13/03/2026\nTreating Doctor: Dr. Vivek Sengupta         Invoice Number: INV-APO-2026-9812\nAdmission Date: 10/03/2026                 Discharge Date: 13/03/2026\nDiagnosis: Acute Appendicitis with Localized Peritonitis\nInsurance TPA Desk: Star Health Insurance   Policy No: STAR-COMP-2024-88912\nITEMIZED BILLING BREAKUP:\n1. Room Rent & Nursing Charges (3 Days @ Rs. 10000/day):  Rs. 30,000.00\n2. ICU / High Dependency Care Charges:                   Rs. 25,000.00\n3. Operation Theatre & Surgeon Consultation Charges:     Rs. 50,000.00\n4. Investigation & Clinical Pathology Charges:           Rs. 20,000.00\n5. Inpatient Pharmacy & Surgical Consumables:            Rs. 23,500.00\nTOTAL BILL AMOUNT: Rs. 148,500.00\nNET PAYABLE: Rs. 148,500.00\nAmount in Words: One Lakh Forty Eight Thousand Five Hundred Only."
+      }
+    ],
+    "extractedData": {
+      "patientName": "Aarav Sharma",
+      "patientAge": 34,
+      "patientGender": "Male",
+      "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-2204",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795456333492-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 148500.0,
+          "amount": 148500.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 148500.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 148500.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795456333492-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-2204 created with 1 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795456333492",
+      "claimId": "clm-1795456333492",
+      "generatedAt": "2026-11-23 17:52:30 UTC",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 25,
+      "recommendedPayableAmount": 148500.0,
+      "advisorySummary": "Claim is mathematically verified, cross-document consistent, and substantiated by policy terms. Recommended payable: \u20b9148,500.00 with \u20b90.00 policy deductions. Awaiting final settlement decision by authorized human reviewer.",
+      "financialBreakdown": {
+        "totalClaimed": 148500.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 148500.0
+      },
+      "policyApplicabilitySummary": "Analyzed against 4 policy clauses",
+      "clinicalConsistencyRating": "Low",
+      "disclaimer": "Automated AI assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795456333493",
+        "claimId": "clm-1795456333492",
+        "timestamp": "2026-11-23T17:52:13.492461",
+        "actorName": "Aarav Sharma",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 148,500.00 with 1 documents."
+      },
+      {
+        "id": "log-1795456333505",
+        "claimId": "clm-1795456333492",
+        "timestamp": "2026-11-23T17:52:13.505467",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795456346171",
+        "claimId": "clm-1795456333492",
+        "timestamp": "2026-11-23T17:52:26.171080",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_APPROVED",
+        "details": "Status updated to 'Approved'. Notes: Decision: APPROVED. Approved: Rs. 148,500.00. Reason: Itemized hospital bill verified and consistent with surgical appendectomy coverage."
+      },
+      {
+        "id": "log-1795456350085",
+        "claimId": "clm-1795456333492",
+        "timestamp": "2026-11-23T17:52:30.085801",
+        "actorName": "ClaimSense AI Engine",
+        "actorRole": "insurance",
+        "action": "BACKGROUND_PROCESSING_COMPLETE",
+        "details": "AI pipeline complete. Status: Under Officer Review. Risk Score: 25/100. Payable: Rs. 148,500.00"
+      }
+    ]
+  },
+  "clm-1795456346942": {
+    "id": "clm-1795456346942",
+    "claimNumber": "CLM-2026-2598",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "Aarav Sharma",
+    "patientAge": 34,
+    "patientGender": "Male",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "aarav.sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 148500.0,
+    "submissionDate": "2026-11-23T17:52:26.942462",
+    "submittedByRole": "customer",
+    "status": "Under Officer Review",
+    "aiProcessingStatus": "Completed",
+    "aiRiskLevel": "Low",
+    "documents": [
+      {
+        "id": "doc-clm-1795456346942-1",
+        "claimId": "clm-1795456346942",
+        "fileName": "bill1.pdf",
+        "fileSize": 1603,
+        "fileType": "application/pdf",
+        "documentType": "Hospital Bill",
+        "uploadedAt": "2026-11-23T17:52:26.942462",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-1795456346942/bill1.pdf",
+        "fileHash": "sha256:91983310",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nAPOLLO SUPER SPECIALITY HOSPITAL\nSarita Vihar, Delhi Mathura Road, New Delhi - 110076\nFINAL INPATIENT TAX INVOICE & ITEMIZED BILL\nPatient Name: Aarav Sharma                  UHID / IPD: APO-IPD-98124\nAge / Gender: 34 Y / Male                  Bill Date: 13/03/2026\nTreating Doctor: Dr. Vivek Sengupta         Invoice Number: INV-APO-2026-9812\nAdmission Date: 10/03/2026                 Discharge Date: 13/03/2026\nDiagnosis: Acute Appendicitis with Localized Peritonitis\nInsurance TPA Desk: Star Health Insurance   Policy No: STAR-COMP-2024-88912\nITEMIZED BILLING BREAKUP:\n1. Room Rent & Nursing Charges (3 Days @ Rs. 10000/day):  Rs. 30,000.00\n2. ICU / High Dependency Care Charges:                   Rs. 25,000.00\n3. Operation Theatre & Surgeon Consultation Charges:     Rs. 50,000.00\n4. Investigation & Clinical Pathology Charges:           Rs. 20,000.00\n5. Inpatient Pharmacy & Surgical Consumables:            Rs. 23,500.00\nTOTAL BILL AMOUNT: Rs. 148,500.00\nNET PAYABLE: Rs. 148,500.00\nAmount in Words: One Lakh Forty Eight Thousand Five Hundred Only."
+      }
+    ],
+    "extractedData": {
+      "patientName": "Aarav Sharma",
+      "patientAge": 34,
+      "patientGender": "Male",
+      "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-2598",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795456346942-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 148500.0,
+          "amount": 148500.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 148500.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 148500.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795456346942-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-2598 created with 1 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795456346942",
+      "claimId": "clm-1795456346942",
+      "generatedAt": "2026-11-23 17:52:43 UTC",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 25,
+      "recommendedPayableAmount": 148500.0,
+      "advisorySummary": "Claim is mathematically verified, cross-document consistent, and substantiated by policy terms. Recommended payable: \u20b9148,500.00 with \u20b90.00 policy deductions. Awaiting final settlement decision by authorized human reviewer.",
+      "financialBreakdown": {
+        "totalClaimed": 148500.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 148500.0
+      },
+      "policyApplicabilitySummary": "Analyzed against 4 policy clauses",
+      "clinicalConsistencyRating": "Low",
+      "disclaimer": "Automated AI assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795456346943",
+        "claimId": "clm-1795456346942",
+        "timestamp": "2026-11-23T17:52:26.942462",
+        "actorName": "Aarav Sharma",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 148,500.00 with 1 documents."
+      },
+      {
+        "id": "log-1795456346948",
+        "claimId": "clm-1795456346942",
+        "timestamp": "2026-11-23T17:52:26.948804",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795456363634",
+        "claimId": "clm-1795456346942",
+        "timestamp": "2026-11-23T17:52:43.634441",
+        "actorName": "ClaimSense AI Engine",
+        "actorRole": "insurance",
+        "action": "BACKGROUND_PROCESSING_COMPLETE",
+        "details": "AI pipeline complete. Status: Under Officer Review. Risk Score: 25/100. Payable: Rs. 148,500.00"
+      }
+    ]
+  },
+  "clm-1795456346950": {
+    "id": "clm-1795456346950",
+    "claimNumber": "CLM-2026-6898",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "Aarav Sharma",
+    "patientAge": 34,
+    "patientGender": "Male",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "aarav.sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 148500.0,
+    "submissionDate": "2026-11-23T17:52:26.950672",
+    "submittedByRole": "customer",
+    "status": "Approved",
+    "aiProcessingStatus": "Completed",
+    "aiRiskLevel": "Low",
+    "documents": [
+      {
+        "id": "doc-clm-1795456346950-1",
+        "claimId": "clm-1795456346950",
+        "fileName": "bill2.pdf",
+        "fileSize": 1603,
+        "fileType": "application/pdf",
+        "documentType": "Hospital Bill",
+        "uploadedAt": "2026-11-23T17:52:26.950672",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-1795456346950/bill2.pdf",
+        "fileHash": "sha256:94724088",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nAPOLLO SUPER SPECIALITY HOSPITAL\nSarita Vihar, Delhi Mathura Road, New Delhi - 110076\nFINAL INPATIENT TAX INVOICE & ITEMIZED BILL\nPatient Name: Aarav Sharma                  UHID / IPD: APO-IPD-98124\nAge / Gender: 34 Y / Male                  Bill Date: 13/03/2026\nTreating Doctor: Dr. Vivek Sengupta         Invoice Number: INV-APO-2026-9812\nAdmission Date: 10/03/2026                 Discharge Date: 13/03/2026\nDiagnosis: Acute Appendicitis with Localized Peritonitis\nInsurance TPA Desk: Star Health Insurance   Policy No: STAR-COMP-2024-88912\nITEMIZED BILLING BREAKUP:\n1. Room Rent & Nursing Charges (3 Days @ Rs. 10000/day):  Rs. 30,000.00\n2. ICU / High Dependency Care Charges:                   Rs. 25,000.00\n3. Operation Theatre & Surgeon Consultation Charges:     Rs. 50,000.00\n4. Investigation & Clinical Pathology Charges:           Rs. 20,000.00\n5. Inpatient Pharmacy & Surgical Consumables:            Rs. 23,500.00\nTOTAL BILL AMOUNT: Rs. 148,500.00\nNET PAYABLE: Rs. 148,500.00\nAmount in Words: One Lakh Forty Eight Thousand Five Hundred Only."
+      }
+    ],
+    "extractedData": {
+      "patientName": "Aarav Sharma",
+      "patientAge": 34,
+      "patientGender": "Male",
+      "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-6898",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795456346950-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 148500.0,
+          "amount": 148500.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 148500.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 148500.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795456346950-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-6898 created with 1 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795456346950",
+      "claimId": "clm-1795456346950",
+      "generatedAt": "2026-11-23 17:52:43 UTC",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 25,
+      "recommendedPayableAmount": 148500.0,
+      "advisorySummary": "Claim is mathematically verified, cross-document consistent, and substantiated by policy terms. Recommended payable: \u20b9148,500.00 with \u20b90.00 policy deductions. Awaiting final settlement decision by authorized human reviewer.",
+      "financialBreakdown": {
+        "totalClaimed": 148500.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 148500.0
+      },
+      "policyApplicabilitySummary": "Analyzed against 4 policy clauses",
+      "clinicalConsistencyRating": "Low",
+      "disclaimer": "Automated AI assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795456346953",
+        "claimId": "clm-1795456346950",
+        "timestamp": "2026-11-23T17:52:26.950672",
+        "actorName": "Aarav Sharma",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 148,500.00 with 1 documents."
+      },
+      {
+        "id": "log-1795456346956",
+        "claimId": "clm-1795456346950",
+        "timestamp": "2026-11-23T17:52:26.956087",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795456363403",
+        "claimId": "clm-1795456346950",
+        "timestamp": "2026-11-23T17:52:43.403776",
+        "actorName": "ClaimSense AI Engine",
+        "actorRole": "insurance",
+        "action": "BACKGROUND_PROCESSING_COMPLETE",
+        "details": "AI pipeline complete. Status: Under Officer Review. Risk Score: 25/100. Payable: Rs. 148,500.00"
+      },
+      {
+        "id": "log-1795457044823",
+        "claimId": "clm-1795456346950",
+        "timestamp": "2026-11-23T18:04:04.823438",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_APPROVED",
+        "details": "Status updated to 'Approved'. Notes: Medical necessity validated; policy clauses satisfied."
+      },
+      {
+        "id": "log-1795457048312",
+        "claimId": "clm-1795456346950",
+        "timestamp": "2026-11-23T18:04:08.312650",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_APPROVED",
+        "details": "Status updated to 'Approved'. Notes: Medical necessity validated; policy clauses satisfied."
+      },
+      {
+        "id": "log-1795457052164",
+        "claimId": "clm-1795456346950",
+        "timestamp": "2026-11-23T18:04:12.164343",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_APPROVED",
+        "details": "Status updated to 'Approved'. Notes: Medical necessity validated; policy clauses satisfied."
+      }
+    ]
+  },
+  "clm-1795456929460": {
+    "id": "clm-1795456929460",
+    "claimNumber": "CLM-2026-2983",
+    "policyNumber": "STAR-COMP-2024-88911",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "sumathi",
+    "patientAge": 34,
+    "patientGender": "Female",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "sumathi sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "nellore",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 6788.0,
+    "submissionDate": "2026-11-23T18:02:09.460114",
+    "submittedByRole": "customer",
+    "status": "Rejected",
+    "aiProcessingStatus": "Completed",
+    "aiRiskLevel": "High",
+    "documents": [
+      {
+        "id": "doc-clm-1795456929460-1",
+        "claimId": "clm-1795456929460",
+        "fileName": "HarshithaChittiboina_InternshalaResume.pdf",
+        "fileSize": 41377,
+        "fileType": "application/pdf",
+        "documentType": "Unrelated or Unrecognized Documents",
+        "uploadedAt": "2026-11-23T18:02:09.460114",
+        "uploadedBy": "sumathi",
+        "storagePath": "claims/clm-1795456929460/HarshithaChittiboina_InternshalaResume.pdf",
+        "fileHash": "sha256:96265656",
+        "ocrConfidence": 0.95,
+        "pageCount": 2,
+        "status": "rejected",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nHarshitha Chittiboina\nharshithachittiboina29@gmail.com |  +91 9100950518 | Sriperumbudur\nCAREER OBJECTIVE\nDetail-oriented Computer Science student with a strong foundation in Python and Java, seeking to leverage my skills in programming,\ndata analysis, and problem-solving to contribute to innovative software development projects.\nWORK EXPERIENCE\nSoftware Development \u2022 Internship\nMay 2026 - Present\nMabel Groups, Chennai\nDeveloped and implemented data preprocessing pipelines, enhancing data quality for analysis, resulting in improved accuracy of\ninsights. Applied machine learning algorithms to address specific business challenges, leading to a measurable increase in operational\nefficiency. Conducted comprehensive data analysis using Python, creating visualizations that identified key trends and insights, which\ninformed strategic decision-making. Collaborated with mentors and team members to deliver data-driven solutions and reports,\ncontributing to a 20% increase in project delivery speed.\nEDUCATION\nB.Tech, Computer Science & Engineering\n2024 - 2028\nSaveetha School Of Engineering\nSenior Secondary (XII), Sse\nScience\n2024\nViswasai Junior College\nPercentage: 96.00%\nSecondary (X), Sse\n2023\nSecondary School\nPercentage: 93.00%\nTRAININGS / CERTIFICATIONS\nIndustry Institution Summit 7.0 - Participation Certificate\nApr 2026 - May 2026\nSaveetha University, Chennai\nPORTFOLIO\nGitHub link \u2197\nLeetcode link \u2197\nPROJECTS\nPropCare \u2013 Predictive Property Intelligence\nPlatform \u2197 \nOct 2026\nIoT-Based Water Quality Monitoring System \u2013\n(JEPPIAAR Hackathon)\nSep 2026\nClaimSense AI \u2013 AI-Powered Insurance Claim\nAnalysis System\nNov 2026 - Present\nClaimSense AI \u2013 AI-Powered Healthcare Insurance\nClaim Verification & Assistance \u2197 \nNov 2026 - Present\nDeveloped ClaimSense AI, an AI-based healthcare insurance\nclaim verification platform. Analyzed medical documents and\npolicy terms to detect missing records and inconsistencies.\nGenerated AI-driven claim assessment reports using document\nextraction and RAG.\nPage - 1/2\n\n--- [Page 2] ---\nSKILLS\n\u2022\u00a0 Java\n\u2022\u00a0 CSS\n\u2022\u00a0 HTML\n\u2022\u00a0 JavaScript\n\u2022\u00a0 Python\n\u2022\u00a0 C#\n\u2022\u00a0 Kotlin\n\u2022\u00a0 MySQL\n\u2022\u00a0 SQL\n\u2022\u00a0 MongoDB\n\u2022\u00a0 Data Structures\n\u2022\u00a0 Operating Systems\n\u2022\u00a0 Arduino\n\u2022\u00a0 Git\n\u2022\u00a0 Power BI\n\u2022\u00a0 VS Code\n\u2022\u00a0 IntelliJ IDEA\n\u2022\u00a0 React\nADDITIONAL DETAILS\n- Received **Best Project Presentation Award** for outstanding project presentation. - Participated in **IET Tech Start Summit**,\ngaining exposure to innovation, technology, and entrepreneurship.\nAnalytical Thinking\nProblem Solving\nTeam Collaboration\nWeb Development\nContent Creation\nPage - 2/2"
+      }
+    ],
+    "extractedData": {
+      "patientName": "sumathi",
+      "patientAge": 34,
+      "patientGender": "Female",
+      "hospitalName": "nellore",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-2983",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795456929460-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 6788.0,
+          "amount": 6788.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 6788.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 6788.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795456929460-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-2983 created with 1 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795456929460",
+      "claimId": "clm-1795456929460",
+      "generatedAt": "2026-11-23 18:02:31 UTC",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 100,
+      "recommendedPayableAmount": 0.0,
+      "advisorySummary": "CRITICAL REJECTION: Non-medical or unrelated document(s) detected: HarshithaChittiboina_InternshalaResume.pdf (Unrelated or Unrecognized Documents). Reason: Document is identified as an invalid/unrelated non-medical document (Utility Bill / Personal Record: matched indicator 'RESUME'). Insurance claims strictly require legitimate healthcare treatment documentation.. The application has rejected this document. Recommended payable amount: \u20b90.00.",
+      "financialBreakdown": {
+        "totalClaimed": 6788.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 0.0
+      },
+      "policyApplicabilitySummary": "Analyzed against 2 policy clauses",
+      "clinicalConsistencyRating": "High",
+      "disclaimer": "Automated AI assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795456929462",
+        "claimId": "clm-1795456929460",
+        "timestamp": "2026-11-23T18:02:09.460114",
+        "actorName": "sumathi",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 6,788.00 with 1 documents."
+      },
+      {
+        "id": "log-1795456929498",
+        "claimId": "clm-1795456929460",
+        "timestamp": "2026-11-23T18:02:09.498235",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795456951126",
+        "claimId": "clm-1795456929460",
+        "timestamp": "2026-11-23T18:02:31.126191",
+        "actorName": "ClaimSense AI Engine",
+        "actorRole": "insurance",
+        "action": "BACKGROUND_PROCESSING_COMPLETE",
+        "details": "AI pipeline complete. Status: Additional Documents Required. Risk Score: 100/100. Payable: Rs. 0.00"
+      },
+      {
+        "id": "log-1795457168527",
+        "claimId": "clm-1795456929460",
+        "timestamp": "2026-11-23T18:06:08.527353",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_APPROVED",
+        "details": "Status updated to 'Approved'. Notes: Medical necessity validated; policy clauses satisfied."
+      },
+      {
+        "id": "log-1795457169750",
+        "claimId": "clm-1795456929460",
+        "timestamp": "2026-11-23T18:06:09.750939",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_REJECTED",
+        "details": "Status updated to 'Rejected'. Notes: Exclusion applied under Policy General Exclusions."
+      }
+    ]
+  },
+  "clm-1795606941394": {
+    "id": "clm-1795606941394",
+    "claimNumber": "CLM-2026-2501",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "HDFC ERGO Optima Secure Global Shield",
+    "patientId": "usr-patient-001",
+    "patientName": "afrin",
+    "patientAge": 20,
+    "patientGender": "Female",
+    "patientPhone": "897654",
+    "patientEmail": "harshitha@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "saveega",
+    "treatingDoctor": "dr.sandeep",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 18505.0,
+    "submissionDate": "2026-11-25T11:42:21.394137",
+    "submittedByRole": "customer",
+    "status": "Additional Documents Required",
+    "aiProcessingStatus": "Completed",
+    "aiRiskLevel": "Medium",
+    "documents": [
+      {
+        "id": "doc-clm-1795606941394-1",
+        "claimId": "clm-1795606941394",
+        "fileName": "01_discharge_valid_sample.pdf",
+        "fileSize": 28848,
+        "fileType": "application/pdf",
+        "documentType": "Discharge Summary",
+        "uploadedAt": "2026-11-25T11:42:21.394137",
+        "uploadedBy": "afrin",
+        "storagePath": "claims/clm-1795606941394/01_discharge_valid_sample.pdf",
+        "fileHash": "sha256:45853999",
+        "ocrConfidence": 0.95,
+        "pageCount": 2,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nSIMULATED PROJECT DATA \u2014 NOT A REAL MEDICAL OR INSURANCE DOCUMENT\nSIMULATED SAMPLE \u2022 AI CLAIM FRAUD DETECTION PROJECT\nDISCHARGE SUMMARY \u2014 VALID SAMPLE\nVALID / CONSISTENT SAMPLE\nHospital Information\nHospital\nGreen Valley Multispecialty Hospital (fictional)\nSample Record ID\nGVH-DS-1001\nAddress\nProject sample address, Chennai, Tamil Nadu\nPatient Details\nPatient Name\nSample Patient A\nAge / Sex\n34 years / Female\nPatient ID\nSIM-PAT-001\nAdmission Date\n15 Nov 2026\nDischarge Date\n19 Nov 2026\nClinical Summary\nDiagnosis\nAcute appendicitis\nProcedure\nLaparoscopic appendectomy\nConsultant\nDr. Sample Clinician\nDischarge Condition\nStable; afebrile; tolerating oral intake\nTreatment and Follow-up\nAnalgesia and antibiotic treatment as prescribed. Wound care instructions given. Follow-up recommended in\n7 days. Return for fever, worsening pain, vomiting, or wound discharge.\nBilling Summary\nRoom and nursing\nI12,000\nProcedure and theatre\nI21,000\nMedication and supplies\nI8,500\nDiagnostics\nI7,000\nTotal\nI48,500\nProject Verification Notes\n\n--- [Page 2] ---\nSIMULATED PROJECT DATA \u2014 NOT A REAL MEDICAL OR INSURANCE DOCUMENT\nInternally consistent sample. Admission, discharge, diagnosis, procedure, and itemized charges align for a\nsimulated claim."
+      },
+      {
+        "id": "doc-clm-1795606941394-2",
+        "claimId": "clm-1795606941394",
+        "fileName": "06_lab_fraud_simulated.pdf",
+        "fileSize": 27959,
+        "fileType": "application/pdf",
+        "documentType": "Laboratory Report",
+        "uploadedAt": "2026-11-25T11:42:21.394137",
+        "uploadedBy": "afrin",
+        "storagePath": "claims/clm-1795606941394/06_lab_fraud_simulated.pdf",
+        "fileHash": "sha256:57314000",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nSIMULATED PROJECT DATA \u2014 NOT A REAL MEDICAL OR INSURANCE DOCUMENT\nSIMULATED SAMPLE \u2022 AI CLAIM FRAUD DETECTION PROJECT\nLABORATORY REPORT \u2014 FRAUD SIMULATION\nFRAUDULENT / ALTERED SIMULATION\nReport Details\nLaboratory\nGreen Valley Diagnostics (fictional)\nReport ID\nGVL-LAB-9002\nPatient ID\nSIM-PAT-002\nCollection\n16 Nov 2026, 08:15\nReported\n16 Nov 2026, 10:05\nTest Results\nWBC\n2.1 \u00d710I/L (illustrative; unusually low for claimed context)\nHemoglobin\n19.8 g/dL (illustrative; requires verification)\nPlatelets\n640 \u00d710I/L (illustrative; elevated)\nCRP\n0.4 mg/L (illustrative; low)\nClinical Context\nThe results are intentionally selected as a test case with an atypical pattern relative to the claimed acute\nappendicitis narrative. Values alone do not establish fraud.\nProject Fraud Flags\nSIMULATED REVIEW FLAGS: clinical pattern may not align with the claimed diagnosis; check original\nlaboratory system, specimen details, units, reference ranges, timestamps, and whether results were\namended. Do not treat anomaly detection as a medical conclusion."
+      }
+    ],
+    "extractedData": {
+      "patientName": "afrin",
+      "patientAge": 20,
+      "patientGender": "Female",
+      "hospitalName": "saveega",
+      "doctorName": "dr.sandeep",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-2501",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795606941394-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 18505.0,
+          "amount": 18505.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 18505.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 18505.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "HDFC ERGO Optima Secure Global Shield",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795606941394-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-2501 created with 2 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795606941394",
+      "claimId": "clm-1795606941394",
+      "generatedAt": "2026-11-25 11:43:09 UTC",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 60,
+      "recommendedPayableAmount": 0.0,
+      "advisorySummary": "Claim documentation is incomplete. Mandatory final itemized hospital bill is absent. No payable amount can be calculated without an authentic hospital invoice. Recommended payable: \u20b90.00.",
+      "financialBreakdown": {
+        "totalClaimed": 18505.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 0.0
+      },
+      "policyApplicabilitySummary": "Analyzed against 4 policy clauses",
+      "clinicalConsistencyRating": "Medium",
+      "disclaimer": "Automated AI assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795606941402",
+        "claimId": "clm-1795606941394",
+        "timestamp": "2026-11-25T11:42:21.394137",
+        "actorName": "afrin",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 18,505.00 with 2 documents."
+      },
+      {
+        "id": "log-1795606941463",
+        "claimId": "clm-1795606941394",
+        "timestamp": "2026-11-25T11:42:21.462976",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795606989389",
+        "claimId": "clm-1795606941394",
+        "timestamp": "2026-11-25T11:43:09.390004",
+        "actorName": "ClaimSense AI Engine",
+        "actorRole": "insurance",
+        "action": "BACKGROUND_PROCESSING_COMPLETE",
+        "details": "AI pipeline complete. Status: Additional Documents Required. Risk Score: 60/100. Payable: Rs. 0.00"
+      }
+    ]
+  },
+  "clm-1795610334881": {
+    "id": "clm-1795610334881",
+    "claimNumber": "CLM-2026-2583",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "Aarav Sharma",
+    "patientAge": 34,
+    "patientGender": "Male",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "aarav.sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 148500.0,
+    "submissionDate": "2026-11-25T12:38:54.881238",
+    "submittedByRole": "customer",
+    "status": "Under Officer Review",
+    "aiProcessingStatus": "Completed",
+    "aiRiskLevel": "Low",
+    "documents": [
+      {
+        "id": "doc-clm-1795610334881-1",
+        "claimId": "clm-1795610334881",
+        "fileName": "Apollo_Final_Itemized_Hospital_Bill.pdf",
+        "fileSize": 1603,
+        "fileType": "application/pdf",
+        "documentType": "Hospital Bill",
+        "uploadedAt": "2026-11-25T12:38:54.881238",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-1795610334881/Apollo_Final_Itemized_Hospital_Bill.pdf",
+        "fileHash": "sha256:18451646",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nAPOLLO SUPER SPECIALITY HOSPITAL\nSarita Vihar, Delhi Mathura Road, New Delhi - 110076\nFINAL INPATIENT TAX INVOICE & ITEMIZED BILL\nPatient Name: Aarav Sharma                  UHID / IPD: APO-IPD-98124\nAge / Gender: 34 Y / Male                  Bill Date: 13/03/2026\nTreating Doctor: Dr. Vivek Sengupta         Invoice Number: INV-APO-2026-9812\nAdmission Date: 10/03/2026                 Discharge Date: 13/03/2026\nDiagnosis: Acute Appendicitis with Localized Peritonitis\nInsurance TPA Desk: Star Health Insurance   Policy No: STAR-COMP-2024-88912\nITEMIZED BILLING BREAKUP:\n1. Room Rent & Nursing Charges (3 Days @ Rs. 10000/day):  Rs. 30,000.00\n2. ICU / High Dependency Care Charges:                   Rs. 25,000.00\n3. Operation Theatre & Surgeon Consultation Charges:     Rs. 50,000.00\n4. Investigation & Clinical Pathology Charges:           Rs. 20,000.00\n5. Inpatient Pharmacy & Surgical Consumables:            Rs. 23,500.00\nTOTAL BILL AMOUNT: Rs. 148,500.00\nNET PAYABLE: Rs. 148,500.00\nAmount in Words: One Lakh Forty Eight Thousand Five Hundred Only."
+      }
+    ],
+    "extractedData": {
+      "patientName": "Aarav Sharma",
+      "patientAge": 34,
+      "patientGender": "Male",
+      "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-2583",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795610334881-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 148500.0,
+          "amount": 148500.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 148500.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 148500.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795610334881-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-2583 created with 1 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795610334881",
+      "claimId": "clm-1795610334881",
+      "generatedAt": "2026-11-25 12:40:45 UTC",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 25,
+      "recommendedPayableAmount": 148500.0,
+      "advisorySummary": "Claim is mathematically verified, cross-document consistent, and substantiated by policy terms. Recommended payable: \u20b9148,500.00 with \u20b90.00 policy deductions. Awaiting final settlement decision by authorized human reviewer.",
+      "financialBreakdown": {
+        "totalClaimed": 148500.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 148500.0
+      },
+      "policyApplicabilitySummary": "Analyzed against 4 policy clauses",
+      "clinicalConsistencyRating": "Low",
+      "disclaimer": "Automated AI assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795610334886",
+        "claimId": "clm-1795610334881",
+        "timestamp": "2026-11-25T12:38:54.881238",
+        "actorName": "Aarav Sharma",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 148,500.00 with 1 documents."
+      },
+      {
+        "id": "log-1795610334925",
+        "claimId": "clm-1795610334881",
+        "timestamp": "2026-11-25T12:38:54.925156",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795610348289",
+        "claimId": "clm-1795610334881",
+        "timestamp": "2026-11-25T12:39:08.289326",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_APPROVED",
+        "details": "Status updated to 'Approved'. Notes: Decision: APPROVED. Approved: Rs. 148,500.00. Reason: Itemized hospital bill verified and consistent with surgical appendectomy coverage."
+      },
+      {
+        "id": "log-1795610445791",
+        "claimId": "clm-1795610334881",
+        "timestamp": "2026-11-25T12:40:45.791355",
+        "actorName": "ClaimSense AI Engine",
+        "actorRole": "insurance",
+        "action": "BACKGROUND_PROCESSING_COMPLETE",
+        "details": "AI pipeline complete. Status: Under Officer Review. Risk Score: 25/100. Payable: Rs. 148,500.00"
+      }
+    ]
+  },
+  "clm-1795610354091": {
+    "id": "clm-1795610354091",
+    "claimNumber": "CLM-2026-3638",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "Aarav Sharma",
+    "patientAge": 34,
+    "patientGender": "Male",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "aarav.sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 148500.0,
+    "submissionDate": "2026-11-25T12:39:14.091881",
+    "submittedByRole": "customer",
+    "status": "Under Officer Review",
+    "aiProcessingStatus": "Completed",
+    "aiRiskLevel": "Low",
+    "documents": [
+      {
+        "id": "doc-clm-1795610354091-1",
+        "claimId": "clm-1795610354091",
+        "fileName": "bill1.pdf",
+        "fileSize": 1603,
+        "fileType": "application/pdf",
+        "documentType": "Hospital Bill",
+        "uploadedAt": "2026-11-25T12:39:14.091881",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-1795610354091/bill1.pdf",
+        "fileHash": "sha256:39046713",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nAPOLLO SUPER SPECIALITY HOSPITAL\nSarita Vihar, Delhi Mathura Road, New Delhi - 110076\nFINAL INPATIENT TAX INVOICE & ITEMIZED BILL\nPatient Name: Aarav Sharma                  UHID / IPD: APO-IPD-98124\nAge / Gender: 34 Y / Male                  Bill Date: 13/03/2026\nTreating Doctor: Dr. Vivek Sengupta         Invoice Number: INV-APO-2026-9812\nAdmission Date: 10/03/2026                 Discharge Date: 13/03/2026\nDiagnosis: Acute Appendicitis with Localized Peritonitis\nInsurance TPA Desk: Star Health Insurance   Policy No: STAR-COMP-2024-88912\nITEMIZED BILLING BREAKUP:\n1. Room Rent & Nursing Charges (3 Days @ Rs. 10000/day):  Rs. 30,000.00\n2. ICU / High Dependency Care Charges:                   Rs. 25,000.00\n3. Operation Theatre & Surgeon Consultation Charges:     Rs. 50,000.00\n4. Investigation & Clinical Pathology Charges:           Rs. 20,000.00\n5. Inpatient Pharmacy & Surgical Consumables:            Rs. 23,500.00\nTOTAL BILL AMOUNT: Rs. 148,500.00\nNET PAYABLE: Rs. 148,500.00\nAmount in Words: One Lakh Forty Eight Thousand Five Hundred Only."
+      }
+    ],
+    "extractedData": {
+      "patientName": "Aarav Sharma",
+      "patientAge": 34,
+      "patientGender": "Male",
+      "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-3638",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795610354091-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 148500.0,
+          "amount": 148500.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 148500.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 148500.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795610354091-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-3638 created with 1 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795610354091",
+      "claimId": "clm-1795610354091",
+      "generatedAt": "2026-11-25 12:40:44 UTC",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 25,
+      "recommendedPayableAmount": 148500.0,
+      "advisorySummary": "Claim is mathematically verified, cross-document consistent, and substantiated by policy terms. Recommended payable: \u20b9148,500.00 with \u20b90.00 policy deductions. Awaiting final settlement decision by authorized human reviewer.",
+      "financialBreakdown": {
+        "totalClaimed": 148500.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 148500.0
+      },
+      "policyApplicabilitySummary": "Analyzed against 4 policy clauses",
+      "clinicalConsistencyRating": "Low",
+      "disclaimer": "Automated AI assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795610354097",
+        "claimId": "clm-1795610354091",
+        "timestamp": "2026-11-25T12:39:14.091881",
+        "actorName": "Aarav Sharma",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 148,500.00 with 1 documents."
+      },
+      {
+        "id": "log-1795610354138",
+        "claimId": "clm-1795610354091",
+        "timestamp": "2026-11-25T12:39:14.138191",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795610444023",
+        "claimId": "clm-1795610354091",
+        "timestamp": "2026-11-25T12:40:44.023818",
+        "actorName": "ClaimSense AI Engine",
+        "actorRole": "insurance",
+        "action": "BACKGROUND_PROCESSING_COMPLETE",
+        "details": "AI pipeline complete. Status: Under Officer Review. Risk Score: 25/100. Payable: Rs. 148,500.00"
+      }
+    ]
+  },
+  "clm-1795610354151": {
+    "id": "clm-1795610354151",
+    "claimNumber": "CLM-2026-4261",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "Aarav Sharma",
+    "patientAge": 34,
+    "patientGender": "Male",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "aarav.sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 148500.0,
+    "submissionDate": "2026-11-25T12:39:14.151874",
+    "submittedByRole": "customer",
+    "status": "Under Officer Review",
+    "aiProcessingStatus": "Completed",
+    "aiRiskLevel": "Low",
+    "documents": [
+      {
+        "id": "doc-clm-1795610354151-1",
+        "claimId": "clm-1795610354151",
+        "fileName": "bill2.pdf",
+        "fileSize": 1603,
+        "fileType": "application/pdf",
+        "documentType": "Hospital Bill",
+        "uploadedAt": "2026-11-25T12:39:14.151874",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-1795610354151/bill2.pdf",
+        "fileHash": "sha256:24158394",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nAPOLLO SUPER SPECIALITY HOSPITAL\nSarita Vihar, Delhi Mathura Road, New Delhi - 110076\nFINAL INPATIENT TAX INVOICE & ITEMIZED BILL\nPatient Name: Aarav Sharma                  UHID / IPD: APO-IPD-98124\nAge / Gender: 34 Y / Male                  Bill Date: 13/03/2026\nTreating Doctor: Dr. Vivek Sengupta         Invoice Number: INV-APO-2026-9812\nAdmission Date: 10/03/2026                 Discharge Date: 13/03/2026\nDiagnosis: Acute Appendicitis with Localized Peritonitis\nInsurance TPA Desk: Star Health Insurance   Policy No: STAR-COMP-2024-88912\nITEMIZED BILLING BREAKUP:\n1. Room Rent & Nursing Charges (3 Days @ Rs. 10000/day):  Rs. 30,000.00\n2. ICU / High Dependency Care Charges:                   Rs. 25,000.00\n3. Operation Theatre & Surgeon Consultation Charges:     Rs. 50,000.00\n4. Investigation & Clinical Pathology Charges:           Rs. 20,000.00\n5. Inpatient Pharmacy & Surgical Consumables:            Rs. 23,500.00\nTOTAL BILL AMOUNT: Rs. 148,500.00\nNET PAYABLE: Rs. 148,500.00\nAmount in Words: One Lakh Forty Eight Thousand Five Hundred Only."
+      }
+    ],
+    "extractedData": {
+      "patientName": "Aarav Sharma",
+      "patientAge": 34,
+      "patientGender": "Male",
+      "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-4261",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795610354151-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 148500.0,
+          "amount": 148500.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 148500.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 148500.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795610354151-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-4261 created with 1 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795610354151",
+      "claimId": "clm-1795610354151",
+      "generatedAt": "2026-11-25 12:40:45 UTC",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 25,
+      "recommendedPayableAmount": 148500.0,
+      "advisorySummary": "Claim is mathematically verified, cross-document consistent, and substantiated by policy terms. Recommended payable: \u20b9148,500.00 with \u20b90.00 policy deductions. Awaiting final settlement decision by authorized human reviewer.",
+      "financialBreakdown": {
+        "totalClaimed": 148500.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 148500.0
+      },
+      "policyApplicabilitySummary": "Analyzed against 4 policy clauses",
+      "clinicalConsistencyRating": "Low",
+      "disclaimer": "Automated AI assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795610354158",
+        "claimId": "clm-1795610354151",
+        "timestamp": "2026-11-25T12:39:14.151874",
+        "actorName": "Aarav Sharma",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 148,500.00 with 1 documents."
+      },
+      {
+        "id": "log-1795610354196",
+        "claimId": "clm-1795610354151",
+        "timestamp": "2026-11-25T12:39:14.196459",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795610445804",
+        "claimId": "clm-1795610354151",
+        "timestamp": "2026-11-25T12:40:45.804946",
+        "actorName": "ClaimSense AI Engine",
+        "actorRole": "insurance",
+        "action": "BACKGROUND_PROCESSING_COMPLETE",
+        "details": "AI pipeline complete. Status: Under Officer Review. Risk Score: 25/100. Payable: Rs. 148,500.00"
+      }
+    ]
+  },
+  "clm-1795624054328": {
+    "id": "clm-1795624054328",
+    "claimNumber": "CLM-2026-8951",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "Aarav Sharma",
+    "patientAge": 34,
+    "patientGender": "Male",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "aarav.sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 148500.0,
+    "submissionDate": "2026-11-25T16:27:34.328614",
+    "submittedByRole": "customer",
+    "status": "Approved",
+    "aiProcessingStatus": "Processing",
+    "aiRiskLevel": "Low",
+    "documents": [
+      {
+        "id": "doc-clm-1795624054328-1",
+        "claimId": "clm-1795624054328",
+        "fileName": "Apollo_Final_Itemized_Hospital_Bill.pdf",
+        "fileSize": 1603,
+        "fileType": "application/pdf",
+        "documentType": "Hospital Bill",
+        "uploadedAt": "2026-11-25T16:27:34.328614",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-1795624054328/Apollo_Final_Itemized_Hospital_Bill.pdf",
+        "fileHash": "sha256:54030044",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nAPOLLO SUPER SPECIALITY HOSPITAL\nSarita Vihar, Delhi Mathura Road, New Delhi - 110076\nFINAL INPATIENT TAX INVOICE & ITEMIZED BILL\nPatient Name: Aarav Sharma                  UHID / IPD: APO-IPD-98124\nAge / Gender: 34 Y / Male                  Bill Date: 13/03/2026\nTreating Doctor: Dr. Vivek Sengupta         Invoice Number: INV-APO-2026-9812\nAdmission Date: 10/03/2026                 Discharge Date: 13/03/2026\nDiagnosis: Acute Appendicitis with Localized Peritonitis\nInsurance TPA Desk: Star Health Insurance   Policy No: STAR-COMP-2024-88912\nITEMIZED BILLING BREAKUP:\n1. Room Rent & Nursing Charges (3 Days @ Rs. 10000/day):  Rs. 30,000.00\n2. ICU / High Dependency Care Charges:                   Rs. 25,000.00\n3. Operation Theatre & Surgeon Consultation Charges:     Rs. 50,000.00\n4. Investigation & Clinical Pathology Charges:           Rs. 20,000.00\n5. Inpatient Pharmacy & Surgical Consumables:            Rs. 23,500.00\nTOTAL BILL AMOUNT: Rs. 148,500.00\nNET PAYABLE: Rs. 148,500.00\nAmount in Words: One Lakh Forty Eight Thousand Five Hundred Only."
+      }
+    ],
+    "extractedData": {
+      "patientName": "Aarav Sharma",
+      "patientAge": 34,
+      "patientGender": "Male",
+      "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-8951",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795624054328-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 148500.0,
+          "amount": 148500.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 148500.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 148500.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795624054328-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-8951 created with 1 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795624054328",
+      "claimId": "clm-1795624054328",
+      "generatedAt": "2026-11-25T16:27:34.328614",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 15,
+      "recommendedPayableAmount": 148500.0,
+      "advisorySummary": "Claim CLM-2026-8951 submitted and queued for background AI assessment and officer review.",
+      "financialBreakdown": {
+        "totalClaimed": 148500.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 148500.0
+      },
+      "policyApplicabilitySummary": "Awaiting final review against active health insurance policy clauses.",
+      "clinicalConsistencyRating": "High",
+      "disclaimer": "AI advisory assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795624054329",
+        "claimId": "clm-1795624054328",
+        "timestamp": "2026-11-25T16:27:34.328614",
+        "actorName": "Aarav Sharma",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 148,500.00 with 1 documents."
+      },
+      {
+        "id": "log-1795624054335",
+        "claimId": "clm-1795624054328",
+        "timestamp": "2026-11-25T16:27:34.335756",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795624067222",
+        "claimId": "clm-1795624054328",
+        "timestamp": "2026-11-25T16:27:47.222772",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_APPROVED",
+        "details": "Status updated to 'Approved'. Notes: Decision: APPROVED. Approved: Rs. 148,500.00. Reason: Itemized hospital bill verified and consistent with surgical appendectomy coverage."
+      }
+    ]
+  },
+  "clm-1795624068759": {
+    "id": "clm-1795624068759",
+    "claimNumber": "CLM-2026-7486",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "Aarav Sharma",
+    "patientAge": 34,
+    "patientGender": "Male",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "aarav.sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 148500.0,
+    "submissionDate": "2026-11-25T16:27:48.759235",
+    "submittedByRole": "customer",
+    "status": "Processing",
+    "aiProcessingStatus": "Processing",
+    "aiRiskLevel": "Low",
+    "documents": [
+      {
+        "id": "doc-clm-1795624068759-1",
+        "claimId": "clm-1795624068759",
+        "fileName": "bill1.pdf",
+        "fileSize": 1603,
+        "fileType": "application/pdf",
+        "documentType": "Hospital Bill",
+        "uploadedAt": "2026-11-25T16:27:48.759235",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-1795624068759/bill1.pdf",
+        "fileHash": "sha256:97295233",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nAPOLLO SUPER SPECIALITY HOSPITAL\nSarita Vihar, Delhi Mathura Road, New Delhi - 110076\nFINAL INPATIENT TAX INVOICE & ITEMIZED BILL\nPatient Name: Aarav Sharma                  UHID / IPD: APO-IPD-98124\nAge / Gender: 34 Y / Male                  Bill Date: 13/03/2026\nTreating Doctor: Dr. Vivek Sengupta         Invoice Number: INV-APO-2026-9812\nAdmission Date: 10/03/2026                 Discharge Date: 13/03/2026\nDiagnosis: Acute Appendicitis with Localized Peritonitis\nInsurance TPA Desk: Star Health Insurance   Policy No: STAR-COMP-2024-88912\nITEMIZED BILLING BREAKUP:\n1. Room Rent & Nursing Charges (3 Days @ Rs. 10000/day):  Rs. 30,000.00\n2. ICU / High Dependency Care Charges:                   Rs. 25,000.00\n3. Operation Theatre & Surgeon Consultation Charges:     Rs. 50,000.00\n4. Investigation & Clinical Pathology Charges:           Rs. 20,000.00\n5. Inpatient Pharmacy & Surgical Consumables:            Rs. 23,500.00\nTOTAL BILL AMOUNT: Rs. 148,500.00\nNET PAYABLE: Rs. 148,500.00\nAmount in Words: One Lakh Forty Eight Thousand Five Hundred Only."
+      }
+    ],
+    "extractedData": {
+      "patientName": "Aarav Sharma",
+      "patientAge": 34,
+      "patientGender": "Male",
+      "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-7486",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795624068759-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 148500.0,
+          "amount": 148500.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 148500.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 148500.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795624068759-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-7486 created with 1 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795624068759",
+      "claimId": "clm-1795624068759",
+      "generatedAt": "2026-11-25T16:27:48.759235",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 15,
+      "recommendedPayableAmount": 148500.0,
+      "advisorySummary": "Claim CLM-2026-7486 submitted and queued for background AI assessment and officer review.",
+      "financialBreakdown": {
+        "totalClaimed": 148500.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 148500.0
+      },
+      "policyApplicabilitySummary": "Awaiting final review against active health insurance policy clauses.",
+      "clinicalConsistencyRating": "High",
+      "disclaimer": "AI advisory assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795624068760",
+        "claimId": "clm-1795624068759",
+        "timestamp": "2026-11-25T16:27:48.759235",
+        "actorName": "Aarav Sharma",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 148,500.00 with 1 documents."
+      },
+      {
+        "id": "log-1795624068769",
+        "claimId": "clm-1795624068759",
+        "timestamp": "2026-11-25T16:27:48.769158",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      }
+    ]
+  },
+  "clm-1795624068772": {
+    "id": "clm-1795624068772",
+    "claimNumber": "CLM-2026-6248",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "Aarav Sharma",
+    "patientAge": 34,
+    "patientGender": "Male",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "aarav.sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 148500.0,
+    "submissionDate": "2026-11-25T16:27:48.772219",
+    "submittedByRole": "customer",
+    "status": "Processing",
+    "aiProcessingStatus": "Processing",
+    "aiRiskLevel": "Low",
+    "documents": [
+      {
+        "id": "doc-clm-1795624068772-1",
+        "claimId": "clm-1795624068772",
+        "fileName": "bill2.pdf",
+        "fileSize": 1603,
+        "fileType": "application/pdf",
+        "documentType": "Hospital Bill",
+        "uploadedAt": "2026-11-25T16:27:48.772219",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-1795624068772/bill2.pdf",
+        "fileHash": "sha256:66414476",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nAPOLLO SUPER SPECIALITY HOSPITAL\nSarita Vihar, Delhi Mathura Road, New Delhi - 110076\nFINAL INPATIENT TAX INVOICE & ITEMIZED BILL\nPatient Name: Aarav Sharma                  UHID / IPD: APO-IPD-98124\nAge / Gender: 34 Y / Male                  Bill Date: 13/03/2026\nTreating Doctor: Dr. Vivek Sengupta         Invoice Number: INV-APO-2026-9812\nAdmission Date: 10/03/2026                 Discharge Date: 13/03/2026\nDiagnosis: Acute Appendicitis with Localized Peritonitis\nInsurance TPA Desk: Star Health Insurance   Policy No: STAR-COMP-2024-88912\nITEMIZED BILLING BREAKUP:\n1. Room Rent & Nursing Charges (3 Days @ Rs. 10000/day):  Rs. 30,000.00\n2. ICU / High Dependency Care Charges:                   Rs. 25,000.00\n3. Operation Theatre & Surgeon Consultation Charges:     Rs. 50,000.00\n4. Investigation & Clinical Pathology Charges:           Rs. 20,000.00\n5. Inpatient Pharmacy & Surgical Consumables:            Rs. 23,500.00\nTOTAL BILL AMOUNT: Rs. 148,500.00\nNET PAYABLE: Rs. 148,500.00\nAmount in Words: One Lakh Forty Eight Thousand Five Hundred Only."
+      }
+    ],
+    "extractedData": {
+      "patientName": "Aarav Sharma",
+      "patientAge": 34,
+      "patientGender": "Male",
+      "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-6248",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795624068772-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 148500.0,
+          "amount": 148500.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 148500.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 148500.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795624068772-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-6248 created with 1 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795624068772",
+      "claimId": "clm-1795624068772",
+      "generatedAt": "2026-11-25T16:27:48.772219",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 15,
+      "recommendedPayableAmount": 148500.0,
+      "advisorySummary": "Claim CLM-2026-6248 submitted and queued for background AI assessment and officer review.",
+      "financialBreakdown": {
+        "totalClaimed": 148500.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 148500.0
+      },
+      "policyApplicabilitySummary": "Awaiting final review against active health insurance policy clauses.",
+      "clinicalConsistencyRating": "High",
+      "disclaimer": "AI advisory assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795624068774",
+        "claimId": "clm-1795624068772",
+        "timestamp": "2026-11-25T16:27:48.772219",
+        "actorName": "Aarav Sharma",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 148,500.00 with 1 documents."
+      },
+      {
+        "id": "log-1795624068786",
+        "claimId": "clm-1795624068772",
+        "timestamp": "2026-11-25T16:27:48.786165",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      }
+    ]
+  },
+  "clm-1795624129851": {
+    "id": "clm-1795624129851",
+    "claimNumber": "CLM-2026-1437",
+    "policyNumber": "STAR-COMP-2024-88912",
+    "policyName": "Star Health Comprehensive Health Shield Plan",
+    "patientId": "usr-patient-001",
+    "patientName": "Aarav Sharma",
+    "patientAge": 34,
+    "patientGender": "Male",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "aarav.sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr. Vivek Sengupta, MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Surgical",
+    "claimedAmount": 148500.0,
+    "submissionDate": "2026-11-25T16:28:49.851712",
+    "submittedByRole": "customer",
+    "status": "Under Officer Review",
+    "aiProcessingStatus": "Completed",
+    "aiRiskLevel": "Low",
+    "documents": [
+      {
+        "id": "doc-clm-1795624129851-1",
+        "claimId": "clm-1795624129851",
+        "fileName": "Apollo_Final_Itemized_Hospital_Bill_INV8821.pdf",
+        "fileSize": 1845200,
+        "fileType": "application/pdf",
+        "documentType": "Hospital Bill",
+        "uploadedAt": "2026-11-25T16:28:49.851712",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-1795624129851/Apollo_Final_Itemized_Hospital_Bill_INV8821.pdf",
+        "fileHash": "sha256:59110868",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "DOCUMENT: Apollo_Final_Itemized_Hospital_Bill_INV8821.pdf\nType: Hospital Bill\nPatient: Aarav Sharma\nHospital: Apollo Super Speciality Hospital, New Delhi\nAmount: Rs. 148,500.00"
+      },
+      {
+        "id": "doc-clm-1795624129851-2",
+        "claimId": "clm-1795624129851",
+        "fileName": "Discharge_Summary_Aarav_Sharma.pdf",
+        "fileSize": 924500,
+        "fileType": "application/pdf",
+        "documentType": "Discharge Summary",
+        "uploadedAt": "2026-11-25T16:28:49.851712",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-1795624129851/Discharge_Summary_Aarav_Sharma.pdf",
+        "fileHash": "sha256:69109334",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "DOCUMENT: Discharge_Summary_Aarav_Sharma.pdf\nType: Discharge Summary\nPatient: Aarav Sharma\nHospital: Apollo Super Speciality Hospital, New Delhi\nAmount: Rs. 148,500.00"
+      },
+      {
+        "id": "doc-clm-1795624129851-3",
+        "claimId": "clm-1795624129851",
+        "fileName": "Ultrasound_Abdomen_and_Blood_Reports.pdf",
+        "fileSize": 1412000,
+        "fileType": "application/pdf",
+        "documentType": "Diagnostic Report",
+        "uploadedAt": "2026-11-25T16:28:49.851712",
+        "uploadedBy": "Aarav Sharma",
+        "storagePath": "claims/clm-1795624129851/Ultrasound_Abdomen_and_Blood_Reports.pdf",
+        "fileHash": "sha256:98437025",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "DOCUMENT: Ultrasound_Abdomen_and_Blood_Reports.pdf\nType: Diagnostic Report\nPatient: Aarav Sharma\nHospital: Apollo Super Speciality Hospital, New Delhi\nAmount: Rs. 148,500.00"
+      }
+    ],
+    "extractedData": {
+      "patientName": "Aarav Sharma",
+      "patientAge": 34,
+      "patientGender": "Male",
+      "hospitalName": "Apollo Super Speciality Hospital, New Delhi",
+      "doctorName": "Dr. Vivek Sengupta, MS General Surgery",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Surgical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-1437",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795624129851-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 148500.0,
+          "amount": 148500.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 148500.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 148500.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Star Health Comprehensive Health Shield Plan",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795624129851-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-1437 created with 3 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795624129851",
+      "claimId": "clm-1795624129851",
+      "generatedAt": "2026-11-25 16:28:58 UTC",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 20,
+      "recommendedPayableAmount": 148500.0,
+      "advisorySummary": "Claim is mathematically verified, cross-document consistent, and substantiated by policy terms. Recommended payable: \u20b9148,500.00 with \u20b90.00 policy deductions. Awaiting final settlement decision by authorized human reviewer.",
+      "financialBreakdown": {
+        "totalClaimed": 148500.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 148500.0
+      },
+      "policyApplicabilitySummary": "Analyzed against 1 policy clauses",
+      "clinicalConsistencyRating": "Low",
+      "disclaimer": "Automated AI assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795624129852",
+        "claimId": "clm-1795624129851",
+        "timestamp": "2026-11-25T16:28:49.851712",
+        "actorName": "Aarav Sharma",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 148,500.00 with 3 documents."
+      },
+      {
+        "id": "log-1795624129879",
+        "claimId": "clm-1795624129851",
+        "timestamp": "2026-11-25T16:28:49.878995",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795624138986",
+        "claimId": "clm-1795624129851",
+        "timestamp": "2026-11-25T16:28:58.986478",
+        "actorName": "ClaimSense AI Engine",
+        "actorRole": "insurance",
+        "action": "BACKGROUND_PROCESSING_COMPLETE",
+        "details": "AI pipeline complete. Status: Under Officer Review. Risk Score: 20/100. Payable: Rs. 148,500.00"
+      }
+    ]
+  },
+  "clm-1795624384379": {
+    "id": "clm-1795624384379",
+    "claimNumber": "CLM-2026-9062",
+    "policyNumber": "STAR-COMP-2024-88988",
+    "policyName": "Care Health Comprehensive Classic",
+    "patientId": "usr-patient-001",
+    "patientName": "Sharma",
+    "patientAge": 15,
+    "patientGender": "Female",
+    "patientPhone": "+91 98201 44521",
+    "patientEmail": "Sharma@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "Speciality Hospital, New Delhi",
+    "treatingDoctor": "Dr.MS General Surgery",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": " Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Inpatient Medical",
+    "claimedAmount": 148500.0,
+    "submissionDate": "2026-11-25T16:33:04.379990",
+    "submittedByRole": "customer",
+    "status": "Additional Documents Required",
+    "aiProcessingStatus": "Completed",
+    "aiRiskLevel": "High",
+    "documents": [
+      {
+        "id": "doc-clm-1795624384379-1",
+        "claimId": "clm-1795624384379",
+        "fileName": "harshi resume final.pdf",
+        "fileSize": 203442,
+        "fileType": "application/pdf",
+        "documentType": "Unrelated or Unrecognized Documents",
+        "uploadedAt": "2026-11-25T16:33:04.379990",
+        "uploadedBy": "Sharma",
+        "storagePath": "claims/clm-1795624384379/harshi resume final.pdf",
+        "fileHash": "sha256:87182599",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "rejected",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nChittiboina Harshitha \n 9100950518 \n harshithachittiboina29@gmail.com \n LinkedIn  |    \n GitHub | \n leetcode \n \nPROFESSIONAL SUMMARY \n \nMotivated Computer Science and Engineering (Data Science) undergraduate with a strong foundation in Java, Data \nStructures and Algorithms, and software development. Interested in building practical technology solutions through problem-\nsolving, continuous learning, and collaborative development. \nEDUCATION \n \nSaveetha School of Engineering, SIMATS \n2024 \u2013 2028 \nB.E. in Computer Science and Engineering (DS) \nCGPA: 9.31/10.0 \nViswasai junior college \n2023\u2013 2024 \nIntermediate (Class XII) \nPercentage: 96.4% \nSecondary School \n2023 \nS.S.C \nPercentage: 93.3% \nPROJECTS \n \n \nAI-Powered Healthcare Insurance Claim Verification&  assisstance \nsystem|git hub \n\u2022 \n Developed ClaimSense AI, an AI-based healthcare insurance claim verification platform. \n\u2022 \nAnalyzed medical documents and policy terms to detect missing records and inconsistencies. \n\u2022 \nGenerated AI-driven claim assessment reports using document extraction and RAG. \nIoT-Based Water Monitoring System (Hackathon Project \u2013 JIT Hackathon) \no Developed an IoT solution to monitor water levels in real time using sensors and microcontrollers. \no Designed a system capable of collecting and transmitting water data for efficient resource management. \no \nPresented the prototype during the JIT Hackathon, collaborating with a team under time constraints. \n      \n         \n \nCERTIFICATIONS \n \nJit Hackathon-Participation Certificate \n2026 \nBuilt an iot based water monitoring system to monitor water levels in real time using sensors and microcontrollers \n \nIndustry Institution Summit 7.0 \u2013 Participation Certificate \n2025 \nCyber Security Project Expo Simats Engineering & IET \n \nTECHNICAL SKILLS \n \nProgramming Languages : Java,Python,C,kotlin \nDatabase And Query Languages:Mysql ,Sql,mongodb\nCore Concepts : Data Structures,Operating \nSystems \nTools: Git ,power BI,vscode,intellij idea,github \nWeb Technologies : Html,Css,Javascript,react js                                                                              \nHardware And Iot:Arduino,Sensors ,Actuators \n \nADDITIONAL INFORMATION \n \n \nLanguages known : English(fluent),Telugu(native) \nStrengths : Analytical Thinking,Problem Solving,Team Collaboration,Adaptibility \nInterests : Webdevelopment,Content Creation"
+      }
+    ],
+    "extractedData": {
+      "patientName": "Sharma",
+      "patientAge": 15,
+      "patientGender": "Female",
+      "hospitalName": "Speciality Hospital, New Delhi",
+      "doctorName": "Dr.MS General Surgery",
+      "diagnosis": " Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Inpatient Medical",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-9062",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795624384379-1",
+          "description": "Inpatient Room & Medical Care ( Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 148500.0,
+          "amount": 148500.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 148500.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 148500.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "Care Health Comprehensive Classic",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795624384379-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-9062 created with 1 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795624384379",
+      "claimId": "clm-1795624384379",
+      "generatedAt": "2026-11-25 16:33:10 UTC",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 100,
+      "recommendedPayableAmount": 0.0,
+      "advisorySummary": "CRITICAL REJECTION: Non-medical or unrelated document(s) detected: harshi resume final.pdf (Unrelated or Unrecognized Documents). Reason: Document is identified as an invalid/unrelated non-medical document (Utility Bill / Personal Record: matched indicator 'RESUME'). Insurance claims strictly require legitimate healthcare treatment documentation.. The application has rejected this document. Recommended payable amount: \u20b90.00.",
+      "financialBreakdown": {
+        "totalClaimed": 148500.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 0.0
+      },
+      "policyApplicabilitySummary": "Analyzed against 2 policy clauses",
+      "clinicalConsistencyRating": "High",
+      "disclaimer": "Automated AI assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795624384385",
+        "claimId": "clm-1795624384379",
+        "timestamp": "2026-11-25T16:33:04.379990",
+        "actorName": "Sharma",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 148,500.00 with 1 documents."
+      },
+      {
+        "id": "log-1795624384437",
+        "claimId": "clm-1795624384379",
+        "timestamp": "2026-11-25T16:33:04.437464",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795624390988",
+        "claimId": "clm-1795624384379",
+        "timestamp": "2026-11-25T16:33:10.988534",
+        "actorName": "ClaimSense AI Engine",
+        "actorRole": "insurance",
+        "action": "BACKGROUND_PROCESSING_COMPLETE",
+        "details": "AI pipeline complete. Status: Additional Documents Required. Risk Score: 100/100. Payable: Rs. 0.00"
+      }
+    ]
+  },
+  "clm-1795707018442": {
+    "id": "clm-1795707018442",
+    "claimNumber": "CLM-2026-3563",
+    "policyNumber": "STAR-COMP-2024-89870",
+    "policyName": "HDFC ERGO Optima Secure Global Shield",
+    "patientId": "usr-patient-001",
+    "patientName": "sunny",
+    "patientAge": 34,
+    "patientGender": "Male",
+    "patientPhone": "9100950518",
+    "patientEmail": "sunny@gmail.com",
+    "hospitalId": "org-hosp-apollo",
+    "hospitalName": "saveeta",
+    "treatingDoctor": "Dr. ramesh",
+    "admissionDate": "2026-03-10",
+    "dischargeDate": "2026-03-13",
+    "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+    "icdCode": "K35.80",
+    "treatmentType": "Day Care",
+    "claimedAmount": 12340.0,
+    "submissionDate": "2026-11-26T15:30:18.442308",
+    "submittedByRole": "customer",
+    "status": "Additional Documents Required",
+    "aiProcessingStatus": "Processing",
+    "aiRiskLevel": "Low",
+    "documents": [
+      {
+        "id": "doc-clm-1795707018442-1",
+        "claimId": "clm-1795707018442",
+        "fileName": "01_discharge_valid_sample.pdf",
+        "fileSize": 28848,
+        "fileType": "application/pdf",
+        "documentType": "Discharge Summary",
+        "uploadedAt": "2026-11-26T15:30:18.442308",
+        "uploadedBy": "sunny",
+        "storagePath": "claims/clm-1795707018442/01_discharge_valid_sample.pdf",
+        "fileHash": "sha256:48215603",
+        "ocrConfidence": 0.95,
+        "pageCount": 2,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nSIMULATED PROJECT DATA \u2014 NOT A REAL MEDICAL OR INSURANCE DOCUMENT\nSIMULATED SAMPLE \u2022 AI CLAIM FRAUD DETECTION PROJECT\nDISCHARGE SUMMARY \u2014 VALID SAMPLE\nVALID / CONSISTENT SAMPLE\nHospital Information\nHospital\nGreen Valley Multispecialty Hospital (fictional)\nSample Record ID\nGVH-DS-1001\nAddress\nProject sample address, Chennai, Tamil Nadu\nPatient Details\nPatient Name\nSample Patient A\nAge / Sex\n34 years / Female\nPatient ID\nSIM-PAT-001\nAdmission Date\n15 Nov 2026\nDischarge Date\n19 Nov 2026\nClinical Summary\nDiagnosis\nAcute appendicitis\nProcedure\nLaparoscopic appendectomy\nConsultant\nDr. Sample Clinician\nDischarge Condition\nStable; afebrile; tolerating oral intake\nTreatment and Follow-up\nAnalgesia and antibiotic treatment as prescribed. Wound care instructions given. Follow-up recommended in\n7 days. Return for fever, worsening pain, vomiting, or wound discharge.\nBilling Summary\nRoom and nursing\nI12,000\nProcedure and theatre\nI21,000\nMedication and supplies\nI8,500\nDiagnostics\nI7,000\nTotal\nI48,500\nProject Verification Notes\n\n--- [Page 2] ---\nSIMULATED PROJECT DATA \u2014 NOT A REAL MEDICAL OR INSURANCE DOCUMENT\nInternally consistent sample. Admission, discharge, diagnosis, procedure, and itemized charges align for a\nsimulated claim."
+      },
+      {
+        "id": "doc-clm-1795707018442-2",
+        "claimId": "clm-1795707018442",
+        "fileName": "05_lab_valid_sample.pdf",
+        "fileSize": 27780,
+        "fileType": "application/pdf",
+        "documentType": "Laboratory Report",
+        "uploadedAt": "2026-11-26T15:30:18.442308",
+        "uploadedBy": "sunny",
+        "storagePath": "claims/clm-1795707018442/05_lab_valid_sample.pdf",
+        "fileHash": "sha256:74132331",
+        "ocrConfidence": 0.95,
+        "pageCount": 1,
+        "status": "processed",
+        "previewUrl": "/documents/generic_bill_preview.png",
+        "ocrText": "--- [Page 1] ---\nSIMULATED PROJECT DATA \u2014 NOT A REAL MEDICAL OR INSURANCE DOCUMENT\nSIMULATED SAMPLE \u2022 AI CLAIM FRAUD DETECTION PROJECT\nLABORATORY REPORT \u2014 VALID SAMPLE\nVALID / CONSISTENT SAMPLE\nReport Details\nLaboratory\nGreen Valley Diagnostics (fictional)\nReport ID\nGVL-LAB-1001\nPatient ID\nSIM-PAT-001\nCollection\n16 Nov 2026, 08:15\nReported\n16 Nov 2026, 10:05\nTest Results\nWBC\n13.2 \u00d710I/L (illustrative; above typical adult reference)\nHemoglobin\n12.4 g/dL (illustrative)\nPlatelets\n278 \u00d710I/L (illustrative)\nCRP\n42 mg/L (illustrative; elevated)\nClinical Context\nIllustrative values may support an inflammatory process in conjunction with clinical assessment. Reference\nintervals vary by laboratory.\nVerification Notes\nPatient ID matches the valid discharge and radiology examples. This sample is not for clinical use."
+      }
+    ],
+    "extractedData": {
+      "patientName": "sunny",
+      "patientAge": 34,
+      "patientGender": "Male",
+      "hospitalName": "saveeta",
+      "doctorName": "Dr. ramesh",
+      "diagnosis": "Acute Appendicitis with Localized Peritonitis",
+      "icdCode": "K35.80",
+      "treatment": "Day Care",
+      "admissionDate": "2026-03-10",
+      "dischargeDate": "2026-03-13",
+      "billNumber": "INV-3563",
+      "billDate": "2026-03-13",
+      "lineItems": [
+        {
+          "id": "item-clm-1795707018442-1",
+          "description": "Inpatient Room & Medical Care (Acute Appendicitis with Localized Peritonitis)",
+          "category": "room_rent",
+          "quantity": 1,
+          "unitRate": 12340.0,
+          "amount": 12340.0,
+          "isCovered": true
+        }
+      ],
+      "subtotalAmount": 12340.0,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "totalClaimedAmount": 12340.0,
+      "confidenceScore": 0.95,
+      "uncertainFields": []
+    },
+    "policyClauses": [
+      {
+        "policyId": "pol-01",
+        "policyName": "HDFC ERGO Optima Secure Global Shield",
+        "clauseId": "SEC-1.1",
+        "clauseTitle": "Standard Inpatient Care Coverage",
+        "pageNumber": 4,
+        "retrievedText": "Expenses incurred during active inpatient hospitalization are covered under policy terms.",
+        "relevanceScore": 0.92,
+        "coverageStatus": "covered"
+      }
+    ],
+    "verificationChecks": [
+      {
+        "id": "chk-clm-1795707018442-1",
+        "title": "Claim Submission Integrity",
+        "category": "arithmetic",
+        "status": "passed",
+        "finding": "Claim saved and registered in database.",
+        "detail": "Claim CLM-2026-3563 created with 2 documents."
+      }
+    ],
+    "integrityFindings": [],
+    "missingDocuments": [],
+    "documentRequests": [],
+    "aiReport": {
+      "id": "rep-clm-1795707018442",
+      "claimId": "clm-1795707018442",
+      "generatedAt": "2026-11-26T15:30:18.442308",
+      "modelEngine": "ClaimSense AI Hybrid Engine (PaddleOCR + LLM RAG)",
+      "overallRiskScore": 15,
+      "recommendedPayableAmount": 12340.0,
+      "advisorySummary": "Claim CLM-2026-3563 submitted and queued for background AI assessment and officer review.",
+      "financialBreakdown": {
+        "totalClaimed": 12340.0,
+        "roomRentDeduction": 0,
+        "nonMedicalItemsDeduction": 0,
+        "copayAmount": 0,
+        "netPayableProposed": 12340.0
+      },
+      "policyApplicabilitySummary": "Awaiting final review against active health insurance policy clauses.",
+      "clinicalConsistencyRating": "High",
+      "disclaimer": "AI advisory assessment. Final decision rests strictly with authorized human reviewer."
+    },
+    "auditLogs": [
+      {
+        "id": "log-1795707018447",
+        "claimId": "clm-1795707018442",
+        "timestamp": "2026-11-26T15:30:18.442308",
+        "actorName": "sunny",
+        "actorRole": "customer",
+        "action": "Claim Submitted",
+        "details": "Submitted new claim for Rs. 12,340.00 with 2 documents."
+      },
+      {
+        "id": "log-1795707018501",
+        "claimId": "clm-1795707018442",
+        "timestamp": "2026-11-26T15:30:18.501442",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_PROCESSING",
+        "details": "Status updated to 'Processing'."
+      },
+      {
+        "id": "log-1795707657713",
+        "claimId": "clm-1795707018442",
+        "timestamp": "2026-11-26T15:40:57.713032",
+        "actorName": "ClaimSense Engine",
+        "actorRole": "insurance",
+        "action": "STATUS_CHANGE_ADDITIONAL_DOCUMENTS_REQUIRED",
+        "details": "Status updated to 'Additional Documents Required'. Notes: Requested Diagnostic Report: please upload correct documents"
+      }
+    ]
+  }
+}

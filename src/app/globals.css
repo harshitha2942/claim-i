@@ -1,0 +1,201 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 204 24% 97%; /* #F5F8FA - Cloud White */
+    --foreground: 211 40% 24%; /* #243B53 - Slate Navy */
+  }
+
+  body {
+    background-color: #F5F8FA;
+    color: #243B53;
+    @apply antialiased selection:bg-[#14B8A6] selection:text-white min-h-screen flex flex-col font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    color: #243B53;
+  }
+}
+
+/* Custom Medical Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #14B8A6;
+}
+
+/* Utility classes for exact Medical Palette */
+.bg-medical-darkTeal {
+  background-color: #0F3D46;
+}
+.text-medical-darkTeal {
+  color: #0F3D46;
+}
+.border-medical-darkTeal {
+  border-color: #0F3D46;
+}
+
+.bg-medical-primaryTeal {
+  background-color: #14B8A6;
+}
+.text-medical-primaryTeal {
+  color: #14B8A6;
+}
+.border-medical-primaryTeal {
+  border-color: #14B8A6;
+}
+
+.bg-medical-softMint {
+  background-color: #E8F7F4;
+}
+.text-medical-softMint {
+  color: #E8F7F4;
+}
+.border-medical-softMint {
+  border-color: #E8F7F4;
+}
+
+.bg-medical-cloudWhite {
+  background-color: #F5F8FA;
+}
+
+.text-medical-slateNavy {
+  color: #243B53;
+}
+.border-medical-slateNavy {
+  border-color: #243B53;
+}
+
+.bg-medical-pureWhite {
+  background-color: #FFFFFF;
+}
+
+/* ==========================================================================
+   ClaimSense AI — Premium Healthcare Enterprise Animations
+   ========================================================================== */
+
+@keyframes evidenceSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes checkmarkPop {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.15);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes pipelinePulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(20, 184, 166, 0.45);
+    border-color: #14B8A6;
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(20, 184, 166, 0);
+    border-color: #0d9488;
+  }
+}
+
+@keyframes radarBeacon {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.9;
+  }
+  70% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+@keyframes connectorFlow {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes assessmentReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.99);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-evidence-reveal {
+  animation: evidenceSlideUp 340ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-checkmark-pop {
+  animation: checkmarkPop 280ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.animate-pipeline-active {
+  animation: pipelinePulse 2.2s infinite ease-in-out;
+}
+
+.animate-radar-beacon {
+  animation: radarBeacon 2.4s cubic-bezier(0, 0.2, 0.8, 1) infinite;
+}
+
+.animate-assessment-reveal {
+  animation: assessmentReveal 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.connector-active-flow {
+  background: linear-gradient(90deg, #14B8A6 0%, #E8F7F4 50%, #14B8A6 100%);
+  background-size: 200% 100%;
+  animation: connectorFlow 2s linear infinite;
+}
+
+/* Accessibility: Strictly respect user's reduced motion settings */
+@media (prefers-reduced-motion: reduce) {
+  .animate-evidence-reveal,
+  .animate-checkmark-pop,
+  .animate-pipeline-active,
+  .animate-radar-beacon,
+  .animate-assessment-reveal,
+  .connector-active-flow {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}
