@@ -1,0 +1,39 @@
+# ==============================================================================
+# ClaimSense AI - FastAPI Backend Dependencies
+# Production-ready requirements for local execution and Render Linux deployment
+# ==============================================================================
+
+# 1. Web Framework, ASGI Server & File Ingestion
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+
+# 2. Configuration & Data Modeling (Pydantic v2)
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
+python-dotenv>=1.0.0
+
+# 3. Document Processing, Vision & OCR
+# Note: pymupdf provides the 'fitz' module for high-speed PDF extraction
+pymupdf>=1.24.0
+pillow>=10.3.0
+numpy>=1.26.0,<3.0.0
+
+# opencv-python-headless is required for headless Linux servers (Render/Docker)
+# to avoid missing X11/libGL.so.1 system display dependency errors
+opencv-python-headless>=4.9.0
+
+# Deep Learning OCR Pipeline (PP-OCRv6) & secondary fallback
+paddleocr>=2.8.0
+paddlepaddle>=2.6.0
+pytesseract>=0.3.10
+
+# 4. AI Models, Embeddings & RAG Integrations
+openai>=1.30.0
+google-genai>=0.1.0
+
+# 5. Database, pgvector & Object Storage
+supabase>=2.4.0
+
+# 6. PDF Assessment Report Compilation
+reportlab>=4.1.0
